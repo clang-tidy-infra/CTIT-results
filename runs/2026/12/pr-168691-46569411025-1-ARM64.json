@@ -1,0 +1,312 @@
+{
+  "artifact_url": "https://github.com/clang-tidy-infra/CTIT/actions/runs/46569411025/artifacts/15452264477",
+  "baseline": null,
+  "check_config": {},
+  "check_name": "bugprone-unsafe-format-string",
+  "duration_seconds": 1792.669775,
+  "finished_at": "2026-12-01T04:32:16.669775Z",
+  "github_run_attempt": 1,
+  "github_run_id": 46569411025,
+  "llvm_revision": "671ac479867c32997ef6bfe758c5ab8e8af90058+patch:143d907c8a8258568cdea30a51de44d3e6593987914da34ddfe7c7dfacbaa575",
+  "pr_number": 168691,
+  "project_runs": [
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 0.4202
+      },
+      "diagnostics": [],
+      "duration_seconds": 10.026047,
+      "project": "abseil-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 0.3996
+      },
+      "diagnostics": [],
+      "duration_seconds": 24.006152,
+      "project": "assimp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 0.0258
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.796921,
+      "project": "box2d",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 1.4418
+      },
+      "diagnostics": [],
+      "duration_seconds": 19.24909,
+      "project": "capnproto",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 0.0408
+      },
+      "diagnostics": [],
+      "duration_seconds": 4.911616,
+      "project": "catch2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 0.9266
+      },
+      "diagnostics": [],
+      "duration_seconds": 12.02075,
+      "project": "cppcheck",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 0.1709
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.526967,
+      "project": "curl",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 0.0194
+      },
+      "diagnostics": [],
+      "duration_seconds": 6.845638,
+      "project": "cxxopts",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 1.7152
+      },
+      "diagnostics": [],
+      "duration_seconds": 27.333728,
+      "project": "doxygen",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 1.116
+      },
+      "diagnostics": [],
+      "duration_seconds": 46.284834,
+      "project": "duckdb",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 0.7069
+      },
+      "diagnostics": [],
+      "duration_seconds": 24.446657,
+      "project": "flatbuffers",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 0.4527
+      },
+      "diagnostics": [],
+      "duration_seconds": 13.081201,
+      "project": "fmt",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 0.9955
+      },
+      "diagnostics": [],
+      "duration_seconds": 13.618977,
+      "project": "harfbuzz",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 0.0008
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.312017,
+      "project": "hidapi",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 0.0785
+      },
+      "diagnostics": [],
+      "duration_seconds": 1.441164,
+      "project": "libgit2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 0.0057
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.689251,
+      "project": "libsoundio",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 0.0149
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.866284,
+      "project": "libuv",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 0.0935
+      },
+      "diagnostics": [],
+      "duration_seconds": 5.462855,
+      "project": "libzmq",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 136.4284
+      },
+      "diagnostics": [],
+      "duration_seconds": 379.60128,
+      "project": "llvm-project",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 0.3274
+      },
+      "diagnostics": [],
+      "duration_seconds": 9.719183,
+      "project": "oatpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 0.7098
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.443404,
+      "project": "open62541",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 1.5887
+      },
+      "diagnostics": [],
+      "duration_seconds": 46.496062,
+      "project": "poco",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 0.0534
+      },
+      "diagnostics": [],
+      "duration_seconds": 12.057534,
+      "project": "re2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 12.5361
+      },
+      "diagnostics": [
+        {
+          "column": 3,
+          "file": "SimTKmath/Optimizers/src/c-cmaes/cmaes.c",
+          "line": 249,
+          "message": "format specifier '%s' without precision may cause buffer overflow; consider using '%.Ns' where N limits output length",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 43.596656,
+      "project": "simbody",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 0.0205
+      },
+      "diagnostics": [],
+      "duration_seconds": 5.866752,
+      "project": "stdexec",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 0.6054
+      },
+      "diagnostics": [],
+      "duration_seconds": 9.57698,
+      "project": "symengine",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 0.0089
+      },
+      "diagnostics": [],
+      "duration_seconds": 1.992343,
+      "project": "tinyspline",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 0.7206
+      },
+      "diagnostics": [
+        {
+          "column": 33,
+          "file": "tests/unit/acutest.h",
+          "line": 1364,
+          "message": "format specifier '%s' without precision may cause buffer overflow; consider using '%.Ns' where N limits output length",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 4.086506,
+      "project": "unicorn",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 0.0269
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.340846,
+      "project": "yaml-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 32.1791
+      },
+      "diagnostics": [],
+      "duration_seconds": 206.9508,
+      "project": "z3",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unsafe-format-string": 0.0527
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.924377,
+      "project": "zstd",
+      "status": "COMPLETED"
+    }
+  ],
+  "runner_arch": "ARM64",
+  "started_at": "2026-12-01T04:02:24+00:00",
+  "status": "COMPLETED"
+}
