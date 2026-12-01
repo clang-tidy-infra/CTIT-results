@@ -1,0 +1,280 @@
+{
+  "artifact_url": "https://github.com/clang-tidy-infra/CTIT/actions/runs/46693286241/artifacts/15514309406",
+  "baseline": null,
+  "check_config": {},
+  "check_name": "performance-noexcept-move-trait",
+  "duration_seconds": 1706.510564,
+  "finished_at": "2026-12-01T17:05:48.510564Z",
+  "github_run_attempt": 1,
+  "github_run_id": 46693286241,
+  "llvm_revision": "81604f167f5f9f8eaecb60d99f6043218529797f+patch:31d390585b940ea429a1ebf84fb713908885ea69b127b85291f76ec612b44a29",
+  "pr_number": 247711,
+  "project_runs": [
+    {
+      "check_profile": {
+        "performance-noexcept-move-trait": 0.2555
+      },
+      "diagnostics": [],
+      "duration_seconds": 9.578078,
+      "project": "abseil-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-noexcept-move-trait": 0.2295
+      },
+      "diagnostics": [],
+      "duration_seconds": 25.929112,
+      "project": "assimp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-noexcept-move-trait": 0.0143
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.574504,
+      "project": "box2d",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-noexcept-move-trait": 0.7714
+      },
+      "diagnostics": [],
+      "duration_seconds": 16.623604,
+      "project": "capnproto",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-noexcept-move-trait": 0.0266
+      },
+      "diagnostics": [],
+      "duration_seconds": 4.512188,
+      "project": "catch2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-noexcept-move-trait": 0.5103
+      },
+      "diagnostics": [],
+      "duration_seconds": 13.483328,
+      "project": "cppcheck",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 2.330685,
+      "project": "curl",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-noexcept-move-trait": 0.0104
+      },
+      "diagnostics": [],
+      "duration_seconds": 5.622388,
+      "project": "cxxopts",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-noexcept-move-trait": 0.9559
+      },
+      "diagnostics": [],
+      "duration_seconds": 28.476294,
+      "project": "doxygen",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-noexcept-move-trait": 0.635
+      },
+      "diagnostics": [],
+      "duration_seconds": 48.76158,
+      "project": "duckdb",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-noexcept-move-trait": 0.4015
+      },
+      "diagnostics": [],
+      "duration_seconds": 29.446536,
+      "project": "flatbuffers",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-noexcept-move-trait": 0.2525
+      },
+      "diagnostics": [],
+      "duration_seconds": 11.639386,
+      "project": "fmt",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-noexcept-move-trait": 0.5794
+      },
+      "diagnostics": [],
+      "duration_seconds": 16.553295,
+      "project": "harfbuzz",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 0.270646,
+      "project": "hidapi",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 1.421804,
+      "project": "libgit2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 0.618177,
+      "project": "libsoundio",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 0.744696,
+      "project": "libuv",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-noexcept-move-trait": 0.0572
+      },
+      "diagnostics": [],
+      "duration_seconds": 4.793914,
+      "project": "libzmq",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-noexcept-move-trait": 84.5077
+      },
+      "diagnostics": [],
+      "duration_seconds": 365.957299,
+      "project": "llvm-project",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-noexcept-move-trait": 0.2014
+      },
+      "diagnostics": [],
+      "duration_seconds": 10.221908,
+      "project": "oatpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 2.53373,
+      "project": "open62541",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-noexcept-move-trait": 0.8933
+      },
+      "diagnostics": [],
+      "duration_seconds": 47.384356,
+      "project": "poco",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-noexcept-move-trait": 0.0302
+      },
+      "diagnostics": [],
+      "duration_seconds": 15.888433,
+      "project": "re2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-noexcept-move-trait": 7.5777
+      },
+      "diagnostics": [],
+      "duration_seconds": 50.119127,
+      "project": "simbody",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-noexcept-move-trait": 0.0141
+      },
+      "diagnostics": [],
+      "duration_seconds": 7.566121,
+      "project": "stdexec",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-noexcept-move-trait": 0.3372
+      },
+      "diagnostics": [],
+      "duration_seconds": 8.257505,
+      "project": "symengine",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-noexcept-move-trait": 0.0008
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.637348,
+      "project": "tinyspline",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 4.46241,
+      "project": "unicorn",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-noexcept-move-trait": 0.0158
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.82859,
+      "project": "yaml-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-noexcept-move-trait": 17.7896
+      },
+      "diagnostics": [],
+      "duration_seconds": 220.509923,
+      "project": "z3",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 2.468477,
+      "project": "zstd",
+      "status": "COMPLETED"
+    }
+  ],
+  "runner_arch": "ARM64",
+  "started_at": "2026-12-01T16:37:22+00:00",
+  "status": "COMPLETED"
+}
