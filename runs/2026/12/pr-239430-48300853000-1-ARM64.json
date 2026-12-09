@@ -1,0 +1,881 @@
+{
+  "artifact_url": "https://github.com/clang-tidy-infra/CTIT/actions/runs/48300853000/artifacts/16287651106",
+  "baseline": null,
+  "check_config": {},
+  "check_name": "portability-function-pointer-equality",
+  "duration_seconds": 2382.606058,
+  "finished_at": "2026-12-09T13:02:20.606058Z",
+  "github_run_attempt": 1,
+  "github_run_id": 48300853000,
+  "llvm_revision": "193db641ac503deef4e228b54765f9e20033783d+patch:e61a53afa73e2c419ec9d1de0249b1ec11f410943ce5e3caac8bebe2853988e7",
+  "pr_number": 239430,
+  "project_runs": [
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 4.3303
+      },
+      "diagnostics": [
+        {
+          "column": 54,
+          "file": "absl/base/internal/atomic_hook.h",
+          "line": 157,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 21,
+          "file": "absl/debugging/internal/vdso_support.cc",
+          "line": 187,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 17,
+          "file": "absl/base/internal/atomic_hook.h",
+          "line": 131,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 19,
+          "file": "absl/synchronization/mutex.cc",
+          "line": 2815,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 24,
+          "file": "absl/container/internal/raw_hash_set.cc",
+          "line": 772,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 10.747516,
+      "project": "abseil-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 0.3539
+      },
+      "diagnostics": [],
+      "duration_seconds": 22.709758,
+      "project": "assimp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 0.0471
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.614155,
+      "project": "box2d",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 0.708
+      },
+      "diagnostics": [],
+      "duration_seconds": 18.290056,
+      "project": "capnproto",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 0.055
+      },
+      "diagnostics": [],
+      "duration_seconds": 3.865124,
+      "project": "catch2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 0.5873
+      },
+      "diagnostics": [],
+      "duration_seconds": 16.109841,
+      "project": "cppcheck",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 0.6666
+      },
+      "diagnostics": [
+        {
+          "column": 31,
+          "file": "lib/sendf.c",
+          "line": 861,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 23,
+          "file": "lib/cfilters.c",
+          "line": 874,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 2.461823,
+      "project": "curl",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 0.006
+      },
+      "diagnostics": [],
+      "duration_seconds": 4.965129,
+      "project": "cxxopts",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 1.5157
+      },
+      "diagnostics": [
+        {
+          "column": 15,
+          "file": "deps/sqlite3/sqlite3.c",
+          "line": 82014,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 13,
+          "file": "deps/sqlite3/sqlite3.c",
+          "line": 82043,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 47,
+          "file": "deps/sqlite3/sqlite3.c",
+          "line": 89155,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 34,
+          "file": "deps/sqlite3/sqlite3.c",
+          "line": 103956,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 34,
+          "file": "deps/sqlite3/sqlite3.c",
+          "line": 103959,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 29,
+          "file": "deps/sqlite3/sqlite3.c",
+          "line": 134227,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 27,
+          "file": "deps/sqlite3/sqlite3.c",
+          "line": 134267,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 24,
+          "file": "deps/sqlite3/sqlite3.c",
+          "line": 137323,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 46,
+          "file": "deps/sqlite3/sqlite3.c",
+          "line": 152360,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 28,
+          "file": "deps/sqlite3/sqlite3.c",
+          "line": 166322,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 25,
+          "file": "deps/sqlite3/sqlite3.c",
+          "line": 175939,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 31.801639,
+      "project": "doxygen",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 24.8511
+      },
+      "diagnostics": [
+        {
+          "column": 21,
+          "file": "src/include/duckdb/function/aggregate_function.hpp",
+          "line": 75,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 53,
+          "file": "src/include/duckdb/function/aggregate_function.hpp",
+          "line": 75,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 81,
+          "file": "src/include/duckdb/function/aggregate_function.hpp",
+          "line": 75,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 18,
+          "file": "src/include/duckdb/function/aggregate_function.hpp",
+          "line": 76,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 45,
+          "file": "src/include/duckdb/function/aggregate_function.hpp",
+          "line": 76,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 19,
+          "file": "src/include/duckdb/function/scalar_function.hpp",
+          "line": 60,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 43,
+          "file": "src/include/duckdb/function/scalar_function.hpp",
+          "line": 60,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 69,
+          "file": "src/include/duckdb/function/scalar_function.hpp",
+          "line": 60,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 50.46892,
+      "project": "duckdb",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 0.4781
+      },
+      "diagnostics": [],
+      "duration_seconds": 30.026281,
+      "project": "flatbuffers",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 0.2191
+      },
+      "diagnostics": [],
+      "duration_seconds": 12.212202,
+      "project": "fmt",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 1.0657
+      },
+      "diagnostics": [
+        {
+          "column": 21,
+          "file": "src/hb-face.cc",
+          "line": 521,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 31,
+          "file": "src/hb-face.cc",
+          "line": 720,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 36,
+          "file": "src/hb-font.cc",
+          "line": 707,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 21,
+          "file": "src/hb-shape-plan.cc",
+          "line": 156,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 1,
+          "file": "src/hb-shaper-list.hh",
+          "line": 42,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 1,
+          "file": "src/hb-shaper-list.hh",
+          "line": 56,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 15.137141,
+      "project": "harfbuzz",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 0.0004
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.300343,
+      "project": "hidapi",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 1.0085
+      },
+      "diagnostics": [
+        {
+          "column": 10,
+          "file": "src/util/vector.h",
+          "line": 114,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 29,
+          "file": "src/util/alloc.c",
+          "line": 105,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 10,
+          "file": "src/util/vector.c",
+          "line": 64,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 32,
+          "file": "src/libgit2/hashsig.c",
+          "line": 327,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 1.504473,
+      "project": "libgit2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 0.0032
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.556808,
+      "project": "libsoundio",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 0.0277
+      },
+      "diagnostics": [
+        {
+          "column": 20,
+          "file": "src/threadpool.c",
+          "line": 339,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 0.905489,
+      "project": "libuv",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 0.2396
+      },
+      "diagnostics": [],
+      "duration_seconds": 4.628002,
+      "project": "libzmq",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 1303.4012
+      },
+      "diagnostics": [
+        {
+          "column": 32,
+          "file": "llvm/include/llvm/TableGen/TableGenBackend.h",
+          "line": 44,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 31,
+          "file": "llvm/include/llvm/TableGen/TableGenBackend.h",
+          "line": 45,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 29,
+          "file": "clang/include/clang/Lex/Preprocessor.h",
+          "line": 2039,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 29,
+          "file": "clang/include/clang/Lex/Preprocessor.h",
+          "line": 2605,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 29,
+          "file": "clang/lib/Lex/PPCaching.cpp",
+          "line": 121,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 27,
+          "file": "clang/lib/Lex/PPCaching.cpp",
+          "line": 129,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 27,
+          "file": "clang/include/clang/AST/RecursiveASTVisitor.h",
+          "line": 85,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 24,
+          "file": "clang/lib/Lex/PPLexerChange.cpp",
+          "line": 118,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 24,
+          "file": "clang/lib/Lex/PPLexerChange.cpp",
+          "line": 157,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 24,
+          "file": "clang/lib/Lex/PPLexerChange.cpp",
+          "line": 176,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 24,
+          "file": "clang/lib/Lex/PPLexerChange.cpp",
+          "line": 212,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 14,
+          "file": "clang/lib/Sema/SemaCodeComplete.cpp",
+          "line": 827,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 41,
+          "file": "clang/lib/Sema/SemaCodeComplete.cpp",
+          "line": 828,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 15,
+          "file": "clang/lib/Sema/SemaCodeComplete.cpp",
+          "line": 829,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 17,
+          "file": "clang/lib/Sema/SemaCodeComplete.cpp",
+          "line": 837,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 21,
+          "file": "clang/lib/Sema/SemaCodeComplete.cpp",
+          "line": 1409,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 24,
+          "file": "clang/lib/Lex/Preprocessor.cpp",
+          "line": 904,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 437.034802,
+      "project": "llvm-project",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 0.4474
+      },
+      "diagnostics": [],
+      "duration_seconds": 10.063552,
+      "project": "oatpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 0.0834
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.667117,
+      "project": "open62541",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 4.9762
+      },
+      "diagnostics": [
+        {
+          "column": 62,
+          "file": "Foundation/include/Poco/Observer.h",
+          "line": 106,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 79,
+          "file": "dependencies/quill/include/quill/core/PatternFormatterOptions.h",
+          "line": 160,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 63,
+          "file": "Foundation/include/Poco/NObserver.h",
+          "line": 160,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 33,
+          "file": "dependencies/hpdf/src/hpdf_font_cid.c",
+          "line": 400,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 98,
+          "file": "Foundation/include/Poco/Delegate.h",
+          "line": 90,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 38,
+          "file": "Foundation/include/Poco/FunctionDelegate.h",
+          "line": 214,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 63,
+          "file": "Net/include/Poco/Net/HTTPObserver.h",
+          "line": 117,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 93,
+          "file": "Net/include/Poco/Net/HTTPObserver.h",
+          "line": 117,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 36,
+          "file": "dependencies/hpdf/src/hpdf_encoder.c",
+          "line": 2761,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 21,
+          "file": "Data/SQLite/include/Poco/Data/SQLite/Utility.h",
+          "line": 171,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C++ language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 42,
+          "file": "dependencies/zlib/src/deflate.c",
+          "line": 777,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 19,
+          "file": "dependencies/sqlite3/src/sqlite3.c",
+          "line": 85085,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 19,
+          "file": "dependencies/sqlite3/src/sqlite3.c",
+          "line": 85092,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 15,
+          "file": "dependencies/sqlite3/src/sqlite3.c",
+          "line": 85957,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 13,
+          "file": "dependencies/sqlite3/src/sqlite3.c",
+          "line": 85987,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 17,
+          "file": "dependencies/sqlite3/src/sqlite3.c",
+          "line": 86148,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 47,
+          "file": "dependencies/sqlite3/src/sqlite3.c",
+          "line": 93424,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 34,
+          "file": "dependencies/sqlite3/src/sqlite3.c",
+          "line": 108985,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 34,
+          "file": "dependencies/sqlite3/src/sqlite3.c",
+          "line": 108988,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 29,
+          "file": "dependencies/sqlite3/src/sqlite3.c",
+          "line": 141781,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 27,
+          "file": "dependencies/sqlite3/src/sqlite3.c",
+          "line": 141824,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 24,
+          "file": "dependencies/sqlite3/src/sqlite3.c",
+          "line": 144978,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 46,
+          "file": "dependencies/sqlite3/src/sqlite3.c",
+          "line": 160994,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 28,
+          "file": "dependencies/sqlite3/src/sqlite3.c",
+          "line": 176124,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 25,
+          "file": "dependencies/sqlite3/src/sqlite3.c",
+          "line": 185964,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 51.469218,
+      "project": "poco",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 0.054
+      },
+      "diagnostics": [],
+      "duration_seconds": 13.813543,
+      "project": "re2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 23.2778
+      },
+      "diagnostics": [],
+      "duration_seconds": 45.387142,
+      "project": "simbody",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 0.0179
+      },
+      "diagnostics": [],
+      "duration_seconds": 6.964139,
+      "project": "stdexec",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 0.3928
+      },
+      "diagnostics": [],
+      "duration_seconds": 9.245927,
+      "project": "symengine",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 0.0066
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.749427,
+      "project": "tinyspline",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 0.57
+      },
+      "diagnostics": [
+        {
+          "column": 60,
+          "file": "uc.c",
+          "line": 792,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 60,
+          "file": "uc.c",
+          "line": 833,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        },
+        {
+          "column": 60,
+          "file": "uc.c",
+          "line": 880,
+          "message": "function pointers can unexpectedly compare equal when linked with '--icf=all', violating the C language standard",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 4.984513,
+      "project": "unicorn",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 0.02
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.467281,
+      "project": "yaml-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 32.4636
+      },
+      "diagnostics": [],
+      "duration_seconds": 228.123945,
+      "project": "z3",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "portability-function-pointer-equality": 0.0527
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.420435,
+      "project": "zstd",
+      "status": "COMPLETED"
+    }
+  ],
+  "runner_arch": "ARM64",
+  "started_at": "2026-12-09T12:22:38+00:00",
+  "status": "COMPLETED",
+  "toolchain": null
+}
