@@ -188,9 +188,7 @@ class LogScale:
             anchor = (
                 "start"
                 if power == self.low
-                else "end"
-                if power == self.high
-                else "middle"
+                else "end" if power == self.high else "middle"
             )
             parts.append(
                 f'<line x1="{x}" x2="{x}" y1="0" y2="5" />'
