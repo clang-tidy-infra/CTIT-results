@@ -1,0 +1,23 @@
+name: Check file naming style
+
+on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - 'runs/**'
+      - 'timings/**'
+  pull_request:
+    branches:
+      - main
+    paths-ignore:
+      - 'runs/**'
+      - 'timings/**'
+
+permissions: {}
+
+jobs:
+  ls-lint:
+    permissions:
+      contents: read
+    uses: clang-tidy-infra/workflows/.github/workflows/file-naming-lint.yaml@b15c6951afee28ead3e089df43c3126e72845bb1 # v1.0.0

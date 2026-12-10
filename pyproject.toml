@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools==84.2.1", "wheel==0.48.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ctit-results"
+version = "0.1.0"
+description = "Results of the Clang-Tidy Integration Tester and the website that shows them"
+readme = "README.md"
+requires-python = ">=3.10"
+# The site generator uses only the standard library.
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "black==26.10.1",
+    "validate-pyproject[all]==0.27",
+    "yamllint==1.38.0",
+    "ruff==0.17.6",
+    "mypy==2.4.1",
+    "zizmor==1.30.1",
+]
+
+# Not an installable package: site/build.py is a script. This only stops
+# setuptools from auto-discovering site/, runs/ and timings/ as packages.
+[tool.setuptools]
+py-modules = []
+
+[tool.black]
+line-length = 88
+target-version = ["py310"]
+extend-exclude = "/(venv|_site)/"
+
+[tool.ruff]
+target-version = "py310"
+lint.ignore = [
+    "E501", # ignore formatting, use black
+    "I001", # ignore imports, use black
+]
+exclude = [
+    "_site",
+    "venv",
+]
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+# Anchored: a bare "_site" would also match the ctit_site package.
+exclude = [
+    "^_site/",
+    "^venv/",
+]
