@@ -1,0 +1,734 @@
+{
+  "artifact_url": "https://github.com/clang-tidy-infra/CTIT/actions/runs/49384478957/artifacts/16808144378",
+  "baseline": null,
+  "check_config": {},
+  "check_name": "bugprone-unused-return-value",
+  "duration_seconds": 1857.433922,
+  "finished_at": "2026-12-14T21:12:35.433922Z",
+  "github_run_attempt": 1,
+  "github_run_id": 49384478957,
+  "llvm_revision": "a93e7c7a20c40286ec6ff2f8b80564ab31cc1e93+patch:aa09f4914e419843e8769a42bf3eee6b6b9d6280df919472a45f614143849c98",
+  "pr_number": 200173,
+  "project_runs": [
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 2.217
+      },
+      "diagnostics": [],
+      "duration_seconds": 11.748884,
+      "project": "abseil-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 2.0808
+      },
+      "diagnostics": [
+        {
+          "column": 13,
+          "file": "code/AssetLib/Irr/IRRLoader.cpp",
+          "line": 701,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 29.83528,
+      "project": "assimp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 0.2321
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.619686,
+      "project": "box2d",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 4.8723
+      },
+      "diagnostics": [],
+      "duration_seconds": 15.096622,
+      "project": "capnproto",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 0.2012
+      },
+      "diagnostics": [],
+      "duration_seconds": 5.193664,
+      "project": "catch2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 4.576
+      },
+      "diagnostics": [],
+      "duration_seconds": 13.96134,
+      "project": "cppcheck",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 5.7911
+      },
+      "diagnostics": [],
+      "duration_seconds": 3.516512,
+      "project": "curl",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 0.0584
+      },
+      "diagnostics": [],
+      "duration_seconds": 5.249449,
+      "project": "cxxopts",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 9.5143
+      },
+      "diagnostics": [
+        {
+          "column": 3,
+          "file": "src/dir.cpp",
+          "line": 125,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "FP"
+        },
+        {
+          "column": 3,
+          "file": "src/dir.cpp",
+          "line": 132,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "FP"
+        }
+      ],
+      "duration_seconds": 36.466146,
+      "project": "doxygen",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 10.9769
+      },
+      "diagnostics": [],
+      "duration_seconds": 56.525129,
+      "project": "duckdb",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 3.1213
+      },
+      "diagnostics": [],
+      "duration_seconds": 26.676437,
+      "project": "flatbuffers",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 1.1798
+      },
+      "diagnostics": [],
+      "duration_seconds": 9.923608,
+      "project": "fmt",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 2.8507
+      },
+      "diagnostics": [],
+      "duration_seconds": 20.00664,
+      "project": "harfbuzz",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 0.0072
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.295434,
+      "project": "hidapi",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 1.8009
+      },
+      "diagnostics": [],
+      "duration_seconds": 1.980478,
+      "project": "libgit2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 0.0714
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.548519,
+      "project": "libsoundio",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 0.2372
+      },
+      "diagnostics": [],
+      "duration_seconds": 1.048989,
+      "project": "libuv",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 0.7342
+      },
+      "diagnostics": [],
+      "duration_seconds": 4.917065,
+      "project": "libzmq",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 1211.5614
+      },
+      "diagnostics": [
+        {
+          "column": 7,
+          "file": "llvm/include/llvm/Support/FileSystem.h",
+          "line": 1247,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 7,
+          "file": "llvm/include/llvm/Support/FileSystem.h",
+          "line": 1432,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 3,
+          "file": "clang/lib/ExtractAPI/ExtractAPIConsumer.cpp",
+          "line": 69,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "clang/lib/ExtractAPI/ExtractAPIConsumer.cpp",
+          "line": 78,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 7,
+          "file": "clang/lib/Serialization/ModuleCache.cpp",
+          "line": 88,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 7,
+          "file": "clang/lib/Serialization/ModuleCache.cpp",
+          "line": 92,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 7,
+          "file": "clang/lib/Serialization/ModuleCache.cpp",
+          "line": 100,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "clang/lib/Serialization/ModuleCache.cpp",
+          "line": 116,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "clang/lib/AST/ByteCode/Interp.cpp",
+          "line": 1675,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 3,
+          "file": "clang/lib/AST/ByteCode/Interp.cpp",
+          "line": 1770,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "clang/lib/Frontend/Rewrite/FrontendActions.cpp",
+          "line": 87,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 3,
+          "file": "clang/lib/Lex/Pragma.cpp",
+          "line": 99,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 9,
+          "file": "llvm/include/llvm/Support/Memory.h",
+          "line": 154,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 7,
+          "file": "llvm/include/llvm/Support/FileUtilities.h",
+          "line": 56,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 7,
+          "file": "llvm/include/llvm/Support/FileUtilities.h",
+          "line": 66,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "clang/tools/clang-installapi/Options.cpp",
+          "line": 893,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "clang/tools/clang-scan-deps/ClangScanDeps.cpp",
+          "line": 296,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "clang/tools/clang-scan-deps/ClangScanDeps.cpp",
+          "line": 298,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 7,
+          "file": "clang/lib/Frontend/SerializedDiagnosticReader.cpp",
+          "line": 174,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 7,
+          "file": "clang/lib/Frontend/SerializedDiagnosticReader.cpp",
+          "line": 226,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "clang/lib/DependencyScanning/ModuleDepCollector.cpp",
+          "line": 713,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "clang/lib/Driver/ToolChains/Clang.cpp",
+          "line": 266,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 3,
+          "file": "clang/lib/Driver/ToolChains/Clang.cpp",
+          "line": 2362,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "clang/lib/Driver/ToolChains/Clang.cpp",
+          "line": 3827,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "clang/lib/DependencyScanning/DependencyScanningWorker.cpp",
+          "line": 85,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 3,
+          "file": "clang/lib/DependencyScanning/DependencyScanningWorker.cpp",
+          "line": 155,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 3,
+          "file": "clang/lib/DependencyScanning/DependencyScanningWorker.cpp",
+          "line": 160,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 3,
+          "file": "clang/lib/DependencyScanning/DependencyScanningWorker.cpp",
+          "line": 180,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 3,
+          "file": "clang/lib/DependencyScanning/DependencyScanningWorker.cpp",
+          "line": 188,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "clang/lib/Tooling/DependencyScanningTool.cpp",
+          "line": 140,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "clang/lib/Frontend/DependencyFile.cpp",
+          "line": 359,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "clang/lib/Basic/FileManager.cpp",
+          "line": 513,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 3,
+          "file": "clang/lib/Driver/ToolChains/AMDGPU.cpp",
+          "line": 262,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 9,
+          "file": "clang/lib/Lex/HeaderSearch.cpp",
+          "line": 913,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 7,
+          "file": "clang/lib/Lex/HeaderSearch.cpp",
+          "line": 939,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "clang/lib/Frontend/PrecompiledPreamble.cpp",
+          "line": 174,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 3,
+          "file": "clang/lib/Frontend/PrecompiledPreamble.cpp",
+          "line": 189,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "clang/lib/Frontend/PrecompiledPreamble.cpp",
+          "line": 228,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 7,
+          "file": "clang/lib/Frontend/CompilerInstance.cpp",
+          "line": 806,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 7,
+          "file": "clang/lib/Frontend/CompilerInstance.cpp",
+          "line": 1529,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "clang/lib/Frontend/CompilerInstance.cpp",
+          "line": 2242,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "clang/lib/StaticAnalyzer/Core/HTMLDiagnostics.cpp",
+          "line": 567,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "clang/lib/CodeGen/ItaniumCXXABI.cpp",
+          "line": 3628,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 3,
+          "file": "clang/tools/clang-format/ClangFormat.cpp",
+          "line": 604,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 38,
+          "file": "clang/lib/Analysis/FlowSensitive/HTMLLogger.cpp",
+          "line": 542,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 39,
+          "file": "clang/lib/Analysis/FlowSensitive/HTMLLogger.cpp",
+          "line": 545,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 7,
+          "file": "clang/tools/driver/cc1as_main.cpp",
+          "line": 652,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 7,
+          "file": "clang/tools/driver/cc1as_main.cpp",
+          "line": 654,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 3,
+          "file": "clang/tools/driver/cc1gen_reproducer_main.cpp",
+          "line": 211,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 7,
+          "file": "clang/tools/libclang/CXLoadedDiagnostic.cpp",
+          "line": 260,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 7,
+          "file": "clang/tools/libclang/CXLoadedDiagnostic.cpp",
+          "line": 263,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 7,
+          "file": "clang/lib/Driver/OffloadBundler.cpp",
+          "line": 505,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 3,
+          "file": "clang/lib/Driver/Driver.cpp",
+          "line": 389,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "clang/lib/Driver/Driver.cpp",
+          "line": 1690,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 7,
+          "file": "clang/lib/Driver/Driver.cpp",
+          "line": 6229,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "clang/lib/Driver/Driver.cpp",
+          "line": 6544,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "clang/lib/Driver/Driver.cpp",
+          "line": 6546,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "clang/tools/libclang/CIndexer.cpp",
+          "line": 224,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        },
+        {
+          "column": 9,
+          "file": "clang/lib/Driver/ToolChains/Cuda.cpp",
+          "line": 177,
+          "message": "the value returned by this function should not be disregarded; neglecting it may lead to errors",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 419.391974,
+      "project": "llvm-project",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 1.5842
+      },
+      "diagnostics": [],
+      "duration_seconds": 12.321593,
+      "project": "oatpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 5.5095
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.938952,
+      "project": "open62541",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 13.8144
+      },
+      "diagnostics": [],
+      "duration_seconds": 63.179587,
+      "project": "poco",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 0.4023
+      },
+      "diagnostics": [],
+      "duration_seconds": 12.845531,
+      "project": "re2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 72.4186
+      },
+      "diagnostics": [],
+      "duration_seconds": 52.643249,
+      "project": "simbody",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 0.0694
+      },
+      "diagnostics": [],
+      "duration_seconds": 9.809135,
+      "project": "stdexec",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 1.7225
+      },
+      "diagnostics": [],
+      "duration_seconds": 8.19783,
+      "project": "symengine",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 0.0931
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.914565,
+      "project": "tinyspline",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 7.032
+      },
+      "diagnostics": [],
+      "duration_seconds": 6.918524,
+      "project": "unicorn",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 0.1277
+      },
+      "diagnostics": [],
+      "duration_seconds": 3.744696,
+      "project": "yaml-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 148.7596
+      },
+      "diagnostics": [],
+      "duration_seconds": 247.625277,
+      "project": "z3",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unused-return-value": 1.0499
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.608408,
+      "project": "zstd",
+      "status": "COMPLETED"
+    }
+  ],
+  "runner_arch": "ARM64",
+  "started_at": "2026-12-14T20:41:38+00:00",
+  "status": "COMPLETED",
+  "toolchain": null
+}
