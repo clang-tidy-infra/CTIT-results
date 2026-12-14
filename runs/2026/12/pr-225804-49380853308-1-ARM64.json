@@ -1,0 +1,865 @@
+{
+  "artifact_url": "https://github.com/clang-tidy-infra/CTIT/actions/runs/49380853308/artifacts/16807730984",
+  "baseline": null,
+  "check_config": {},
+  "check_name": "bugprone-use-after-move",
+  "duration_seconds": 1979.695206,
+  "finished_at": "2026-12-14T20:40:47.695206Z",
+  "github_run_attempt": 1,
+  "github_run_id": 49380853308,
+  "llvm_revision": "a93e7c7a20c40286ec6ff2f8b80564ab31cc1e93+patch:21400598ea8f2499d13adf2dd9147278df4be0c9457b50255669a78064e99cc4",
+  "pr_number": 225804,
+  "project_runs": [
+    {
+      "check_profile": {
+        "bugprone-use-after-move": 18.2467
+      },
+      "diagnostics": [],
+      "duration_seconds": 12.764083,
+      "project": "abseil-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-use-after-move": 16.592
+      },
+      "diagnostics": [
+        {
+          "column": 40,
+          "file": "code/AssetLib/ASE/ASEParser.h",
+          "line": 95,
+          "message": "'other' used after it was moved",
+          "verdict": "FP"
+        },
+        {
+          "column": 26,
+          "file": "code/AssetLib/ASE/ASEParser.h",
+          "line": 96,
+          "message": "'other' used after it was moved",
+          "verdict": "FP"
+        },
+        {
+          "column": 21,
+          "file": "code/AssetLib/ASE/ASEParser.h",
+          "line": 97,
+          "message": "'other' used after it was moved",
+          "verdict": "FP"
+        },
+        {
+          "column": 9,
+          "file": "code/AssetLib/ASE/ASEParser.h",
+          "line": 98,
+          "message": "'other' used after it was moved",
+          "verdict": "FP"
+        }
+      ],
+      "duration_seconds": 22.306291,
+      "project": "assimp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-use-after-move": 0.4177
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.634632,
+      "project": "box2d",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-use-after-move": 9.601
+      },
+      "diagnostics": [],
+      "duration_seconds": 17.236094,
+      "project": "capnproto",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-use-after-move": 0.3035
+      },
+      "diagnostics": [],
+      "duration_seconds": 4.287726,
+      "project": "catch2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-use-after-move": 41.5109
+      },
+      "diagnostics": [],
+      "duration_seconds": 14.251544,
+      "project": "cppcheck",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 2.516122,
+      "project": "curl",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-use-after-move": 0.6275
+      },
+      "diagnostics": [],
+      "duration_seconds": 5.500715,
+      "project": "cxxopts",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-use-after-move": 88.2119
+      },
+      "diagnostics": [
+        {
+          "column": 55,
+          "file": "src/outputlist.h",
+          "line": 299,
+          "message": "'args' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 55,
+          "file": "src/outputlist.h",
+          "line": 775,
+          "message": "'args' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 51,
+          "file": "src/indexlist.h",
+          "line": 82,
+          "message": "'args' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 72,
+          "file": "deps/TinyDeflate/gunzip.hh",
+          "line": 699,
+          "message": "'input' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 77,
+          "file": "deps/TinyDeflate/gunzip.hh",
+          "line": 762,
+          "message": "'input' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 71,
+          "file": "deps/TinyDeflate/gunzip.hh",
+          "line": 771,
+          "message": "'input' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 13,
+          "file": "deps/TinyDeflate/gunzip.hh",
+          "line": 976,
+          "message": "'input' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 19,
+          "file": "deps/TinyDeflate/gunzip.hh",
+          "line": 978,
+          "message": "'input' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 54,
+          "file": "deps/TinyDeflate/gunzip.hh",
+          "line": 978,
+          "message": "'input' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 41,
+          "file": "deps/TinyDeflate/gunzip.hh",
+          "line": 979,
+          "message": "'input' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 41,
+          "file": "deps/TinyDeflate/gunzip.hh",
+          "line": 980,
+          "message": "'input' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 33,
+          "file": "deps/TinyDeflate/gunzip.hh",
+          "line": 981,
+          "message": "'input' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 13,
+          "file": "deps/TinyDeflate/gunzip.hh",
+          "line": 993,
+          "message": "'input' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 17,
+          "file": "deps/TinyDeflate/gunzip.hh",
+          "line": 999,
+          "message": "'input' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 46,
+          "file": "deps/TinyDeflate/gunzip.hh",
+          "line": 1006,
+          "message": "'input' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 126,
+          "file": "deps/TinyDeflate/gunzip.hh",
+          "line": 1024,
+          "message": "'input' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 171,
+          "file": "deps/TinyDeflate/gunzip.hh",
+          "line": 1024,
+          "message": "'backtrack' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 126,
+          "file": "deps/TinyDeflate/gunzip.hh",
+          "line": 1027,
+          "message": "'input' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 172,
+          "file": "deps/TinyDeflate/gunzip.hh",
+          "line": 1027,
+          "message": "'backtrack' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 21,
+          "file": "deps/TinyDeflate/gunzip.hh",
+          "line": 1038,
+          "message": "'input' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 25,
+          "file": "deps/TinyDeflate/gunzip.hh",
+          "line": 1047,
+          "message": "'input' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 17,
+          "file": "deps/TinyDeflate/gunzip.hh",
+          "line": 1064,
+          "message": "'input' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 22,
+          "file": "deps/TinyDeflate/gunzip.hh",
+          "line": 1076,
+          "message": "'input' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 22,
+          "file": "deps/TinyDeflate/gunzip.hh",
+          "line": 1077,
+          "message": "'input' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 13,
+          "file": "deps/spdlog/include/spdlog/pattern_formatter-inl.h",
+          "line": 1332,
+          "message": "'user_chars' used after it was moved",
+          "verdict": "FP"
+        }
+      ],
+      "duration_seconds": 32.479922,
+      "project": "doxygen",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-use-after-move": 191.9742
+      },
+      "diagnostics": [
+        {
+          "column": 9,
+          "file": "tools/rest/json.hpp",
+          "line": 19428,
+          "message": "'val' used after it was moved",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 60.329554,
+      "project": "duckdb",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-use-after-move": 12.0341
+      },
+      "diagnostics": [
+        {
+          "column": 16,
+          "file": "tests/test_builder.h",
+          "line": 71,
+          "message": "'src' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 18,
+          "file": "tests/test_builder.h",
+          "line": 94,
+          "message": "'src' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 18,
+          "file": "tests/test_builder.h",
+          "line": 103,
+          "message": "'src' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 18,
+          "file": "tests/test_builder.h",
+          "line": 114,
+          "message": "'src' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 18,
+          "file": "tests/test_builder.h",
+          "line": 125,
+          "message": "'src' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 18,
+          "file": "tests/test_builder.h",
+          "line": 139,
+          "message": "'src' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 18,
+          "file": "tests/test_builder.h",
+          "line": 158,
+          "message": "'src' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 20,
+          "file": "tests/test_builder.h",
+          "line": 274,
+          "message": "'src' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 20,
+          "file": "tests/test_builder.h",
+          "line": 294,
+          "message": "'src' used after it was moved",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 32.568906,
+      "project": "flatbuffers",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-use-after-move": 4.0213
+      },
+      "diagnostics": [
+        {
+          "column": 15,
+          "file": "test/os-test.cc",
+          "line": 189,
+          "message": "'bf' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 15,
+          "file": "test/os-test.cc",
+          "line": 199,
+          "message": "'bf' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 17,
+          "file": "test/os-test.cc",
+          "line": 314,
+          "message": "'f' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 17,
+          "file": "test/os-test.cc",
+          "line": 324,
+          "message": "'f' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 31,
+          "file": "test/format-test.cc",
+          "line": 227,
+          "message": "'buffer' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 33,
+          "file": "test/format-test.cc",
+          "line": 258,
+          "message": "'buffer' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 31,
+          "file": "test/format-test.cc",
+          "line": 268,
+          "message": "'buffer' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 33,
+          "file": "test/format-test.cc",
+          "line": 289,
+          "message": "'buffer' used after it was moved",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 12.279871,
+      "project": "fmt",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-use-after-move": 7.4334
+      },
+      "diagnostics": [],
+      "duration_seconds": 19.264441,
+      "project": "harfbuzz",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 0.285067,
+      "project": "hidapi",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 1.49332,
+      "project": "libgit2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 0.615166,
+      "project": "libsoundio",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 0.768214,
+      "project": "libuv",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-use-after-move": 1.729
+      },
+      "diagnostics": [],
+      "duration_seconds": 5.649476,
+      "project": "libzmq",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-use-after-move": 2553.3283
+      },
+      "diagnostics": [
+        {
+          "column": 65,
+          "file": "llvm/include/llvm/Support/Error.h",
+          "line": 979,
+          "message": "'Hs' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 70,
+          "file": "llvm/include/llvm/ADT/iterator.h",
+          "line": 343,
+          "message": "'Range' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 68,
+          "file": "llvm/include/llvm/ADT/iterator.h",
+          "line": 344,
+          "message": "'Range' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 58,
+          "file": "llvm/include/llvm/ADT/StringMap.h",
+          "line": 157,
+          "message": "'RHS' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 70,
+          "file": "llvm/include/llvm/ADT/iterator.h",
+          "line": 370,
+          "message": "'Range' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 68,
+          "file": "llvm/include/llvm/ADT/iterator.h",
+          "line": 371,
+          "message": "'Range' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 31,
+          "file": "llvm/include/llvm/IR/ModuleSummaryIndex.h",
+          "line": 559,
+          "message": "'Refs' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 48,
+          "file": "clang/include/clang/ASTMatchers/ASTMatchersInternal.h",
+          "line": 1189,
+          "message": "'t' used after it was forwarded",
+          "verdict": "FP"
+        },
+        {
+          "column": 7,
+          "file": "clang/lib/AST/Randstruct.cpp",
+          "line": 101,
+          "message": "'CurrentBitfieldRun' used after it was moved",
+          "verdict": "FP"
+        },
+        {
+          "column": 9,
+          "file": "clang/lib/AST/Randstruct.cpp",
+          "line": 125,
+          "message": "'CurrentBucket' used after it was moved",
+          "verdict": "FP"
+        },
+        {
+          "column": 31,
+          "file": "clang/include/clang/AST/IgnoreExpr.h",
+          "line": 28,
+          "message": "'Fns' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 68,
+          "file": "clang/include/clang/AST/NonTrivialTypeVisitor.h",
+          "line": 103,
+          "message": "'Args' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 43,
+          "file": "clang/include/clang/AST/Expr.h",
+          "line": 5245,
+          "message": "'C' used after it was forwarded",
+          "verdict": "TP"
+        },
+        {
+          "column": 32,
+          "file": "clang/lib/Parse/ParseExprCXX.cpp",
+          "line": 1460,
+          "message": "'Attributes' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 47,
+          "file": "clang/tools/clang-linker-wrapper/ClangLinkerWrapper.cpp",
+          "line": 1227,
+          "message": "'Binary' used after it was moved",
+          "verdict": "FP"
+        },
+        {
+          "column": 47,
+          "file": "clang/tools/clang-linker-wrapper/ClangLinkerWrapper.cpp",
+          "line": 1257,
+          "message": "'Binary' used after it was moved",
+          "verdict": "FP"
+        }
+      ],
+      "duration_seconds": 456.29424,
+      "project": "llvm-project",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-use-after-move": 19.0823
+      },
+      "diagnostics": [
+        {
+          "column": 19,
+          "file": "test/oatpp/core/data/mapping/type/PairListTest.cpp",
+          "line": 120,
+          "message": "'map1' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 19,
+          "file": "test/oatpp/core/data/mapping/type/UnorderedSetTest.cpp",
+          "line": 114,
+          "message": "'set1' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 18,
+          "file": "test/oatpp/core/data/mapping/type/PrimitiveTest.cpp",
+          "line": 145,
+          "message": "'i1' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 18,
+          "file": "test/oatpp/core/data/mapping/type/PrimitiveTest.cpp",
+          "line": 242,
+          "message": "'b1' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 18,
+          "file": "test/oatpp/core/data/mapping/type/StringTest.cpp",
+          "line": 128,
+          "message": "'s1' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 19,
+          "file": "test/oatpp/core/data/mapping/type/AnyTest.cpp",
+          "line": 161,
+          "message": "'any1' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 18,
+          "file": "test/oatpp/core/data/share/LazyStringMapTest.cpp",
+          "line": 128,
+          "message": "'map1' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 19,
+          "file": "test/oatpp/core/data/mapping/type/ListTest.cpp",
+          "line": 112,
+          "message": "'list1' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 19,
+          "file": "test/oatpp/core/data/mapping/type/VectorTest.cpp",
+          "line": 112,
+          "message": "'vector1' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 19,
+          "file": "test/oatpp/core/data/mapping/type/ObjectWrapperTest.cpp",
+          "line": 159,
+          "message": "'pw2' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 19,
+          "file": "test/oatpp/core/data/mapping/type/UnorderedMapTest.cpp",
+          "line": 116,
+          "message": "'map1' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 19,
+          "file": "test/oatpp/core/data/mapping/type/EnumTest.cpp",
+          "line": 296,
+          "message": "'e2' used after it was moved",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 10.720068,
+      "project": "oatpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 2.470296,
+      "project": "open62541",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-use-after-move": 47.6984
+      },
+      "diagnostics": [
+        {
+          "column": 9,
+          "file": "Foundation/include/Poco/ordered_hash.h",
+          "line": 708,
+          "message": "'key' used after it was forwarded",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 51.243429,
+      "project": "poco",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-use-after-move": 1.9357
+      },
+      "diagnostics": [],
+      "duration_seconds": 14.358486,
+      "project": "re2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-use-after-move": 308.6998
+      },
+      "diagnostics": [
+        {
+          "column": 59,
+          "file": "SimTKcommon/tests/TestCloneOnWritePtr.cpp",
+          "line": 298,
+          "message": "'r' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 59,
+          "file": "SimTKcommon/tests/TestCloneOnWritePtr.cpp",
+          "line": 338,
+          "message": "'bptr2' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 17,
+          "file": "SimTKcommon/tests/TestCloneOnWritePtr.cpp",
+          "line": 483,
+          "message": "'updub' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 36,
+          "file": "SimTKcommon/tests/TestArray.cpp",
+          "line": 891,
+          "message": "'ad1' used after it was moved",
+          "verdict": "TP"
+        },
+        {
+          "column": 34,
+          "file": "SimTKcommon/tests/TestArray.cpp",
+          "line": 894,
+          "message": "'ad2' used after it was moved",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 56.812127,
+      "project": "simbody",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-use-after-move": 0.3799
+      },
+      "diagnostics": [],
+      "duration_seconds": 7.685994,
+      "project": "stdexec",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-use-after-move": 17.7593
+      },
+      "diagnostics": [],
+      "duration_seconds": 8.901233,
+      "project": "symengine",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-use-after-move": 0.0104
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.514701,
+      "project": "tinyspline",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 4.214615,
+      "project": "unicorn",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-use-after-move": 0.3978
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.70207,
+      "project": "yaml-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-use-after-move": 940.3767
+      },
+      "diagnostics": [
+        {
+          "column": 21,
+          "file": "src/qe/mbp/mbp_arrays.cpp",
+          "line": 837,
+          "message": "'r' used after it was moved",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 273.518527,
+      "project": "z3",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 2.233977,
+      "project": "zstd",
+      "status": "COMPLETED"
+    }
+  ],
+  "runner_arch": "ARM64",
+  "started_at": "2026-12-14T20:07:48+00:00",
+  "status": "COMPLETED",
+  "toolchain": null
+}
