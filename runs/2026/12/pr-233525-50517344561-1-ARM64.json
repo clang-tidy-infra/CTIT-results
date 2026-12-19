@@ -1,0 +1,17 @@
+{
+  "artifact_url": "https://github.com/clang-tidy-infra/CTIT/actions/runs/50517344561/artifacts/17322867265",
+  "baseline": null,
+  "check_config": {},
+  "check_name": "clang-analyzer-alpha.cplusplus.PlacementSelfCopy",
+  "duration_seconds": 520.817378,
+  "finished_at": "2026-12-19T18:02:10.817378Z",
+  "github_run_attempt": 1,
+  "github_run_id": 50517344561,
+  "llvm_revision": "da91cc6aafdabb8b22081b1d0d14749443639670+patch:1a8ebef743a26aa21cd70e4fe55c6027535e77a215c1c0de6ab482f25158afe1",
+  "pr_number": 233525,
+  "project_runs": [],
+  "runner_arch": "ARM64",
+  "started_at": "2026-12-19T17:53:30+00:00",
+  "status": "FAILED",
+  "toolchain": null
+}
