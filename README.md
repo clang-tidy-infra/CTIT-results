@@ -9,6 +9,20 @@ CTIT commits the files under `runs/` and `timings/` automatically. To test
 your own clang-tidy change, follow the instructions in the
 [CTIT repository](https://github.com/clang-tidy-infra/CTIT).
 
+## PR API
+
+The site builds `api/index.json` keyed by LLVM PR number and `api/pr/<number>.json`
+with `pr` and `runs` (newest first). The index groups possible false positives
+by project. Per-PR records include AI FP examples with source links when built
+with `--ctit`. The report and original JSON contain all other diagnostics.
+Only the latest run per patch, check, architecture, options and toolchain enters
+the index. Older attempts remain in history as `repeat` without project details.
+
+`patch` is the SHA-256 suffix of `llvm_revision`, or null. `new` and `existing`
+compare diagnostics, regardless of verdict, against the embedded baseline at
+the same LLVM base for projects completed on both sides. Other examples have
+`change: unknown`. An incomplete run or unclassified warnings can hide issues.
+
 ## Runs
 
 Each CTIT run writes one JSON file:
