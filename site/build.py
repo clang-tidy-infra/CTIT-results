@@ -9,6 +9,7 @@ import shutil
 from collections import defaultdict
 from pathlib import Path
 
+from ctit_site.api import build_api
 from ctit_site.model import Run, load_runs
 from ctit_site.pages.about import build_about
 from ctit_site.pages.checks import build_checks
@@ -44,6 +45,7 @@ def build(
         groups[run.group].append(run)
 
     build_index(site, groups)
+    build_api(site, runs)
     build_checks(site, runs)
     build_about(site)
     build_summary(site, runs)
