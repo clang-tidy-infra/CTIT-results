@@ -1,0 +1,631 @@
+{
+  "artifact_url": "https://github.com/clang-tidy-infra/CTIT/actions/runs/51201157680/artifacts/17612081760",
+  "baseline": {
+    "llvm_revision": "938ca5cb5a32008165600373e48803b50fb04e4c",
+    "project_runs": [
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 9.655122,
+        "project": "abseil-cpp",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 23.103007,
+        "project": "assimp",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 0.593829,
+        "project": "box2d",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 13.918809,
+        "project": "capnproto",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 3.775338,
+        "project": "catch2",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 14.010262,
+        "project": "cppcheck",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 2.465318,
+        "project": "curl",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 6.509671,
+        "project": "cxxopts",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [
+          {
+            "column": 7,
+            "file": "src/latexdocvisitor.cpp",
+            "line": 1007,
+            "message": "redundant condition 'pdfHyperlinks'",
+            "verdict": null
+          }
+        ],
+        "duration_seconds": 33.05854,
+        "project": "doxygen",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 44.146385,
+        "project": "duckdb",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 36.81246,
+        "project": "flatbuffers",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 8.677123,
+        "project": "fmt",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 17.548695,
+        "project": "harfbuzz",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 0.338102,
+        "project": "hidapi",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 1.566792,
+        "project": "libgit2",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 5.465589,
+        "project": "libobjc2",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 0.527142,
+        "project": "libsoundio",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 0.823548,
+        "project": "libuv",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 4.650701,
+        "project": "libzmq",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [
+          {
+            "column": 7,
+            "file": "clang/lib/CodeGen/CGStmtOpenMP.cpp",
+            "line": 2896,
+            "message": "redundant condition 'UseOMPIRBuilder'",
+            "verdict": null
+          },
+          {
+            "column": 7,
+            "file": "clang/lib/CodeGen/CGExprAgg.cpp",
+            "line": 1468,
+            "message": "redundant condition 'DtorKind'",
+            "verdict": null
+          },
+          {
+            "column": 7,
+            "file": "clang/lib/CodeGen/CGExprAgg.cpp",
+            "line": 1870,
+            "message": "redundant condition 'dtorKind'",
+            "verdict": null
+          }
+        ],
+        "duration_seconds": 355.238283,
+        "project": "llvm-project",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 10.586789,
+        "project": "oatpp",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 2.403988,
+        "project": "open62541",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 41.652847,
+        "project": "poco",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 16.668563,
+        "project": "re2",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 41.646071,
+        "project": "simbody",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 8.614426,
+        "project": "stdexec",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 7.413301,
+        "project": "symengine",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 1.970138,
+        "project": "tinyspline",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 4.046462,
+        "project": "unicorn",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 2.991301,
+        "project": "yaml-cpp",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 198.689736,
+        "project": "z3",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 2.354901,
+        "project": "zstd",
+        "status": "COMPLETED"
+      }
+    ]
+  },
+  "check_config": {},
+  "check_name": "bugprone-redundant-branch-condition",
+  "duration_seconds": 3104.269262,
+  "finished_at": "2026-12-23T00:39:44.269262Z",
+  "github_run_attempt": 1,
+  "github_run_id": 51201157680,
+  "llvm_revision": "938ca5cb5a32008165600373e48803b50fb04e4c+patch:9caa5e988ae45744048dad9ee5f3be81f022be2448fa8a2cf17d6faed96a389b",
+  "pr_number": 242598,
+  "project_runs": [
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.0739
+      },
+      "diagnostics": [],
+      "duration_seconds": 9.328885,
+      "project": "abseil-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.0561
+      },
+      "diagnostics": [],
+      "duration_seconds": 18.115046,
+      "project": "assimp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.0074
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.663104,
+      "project": "box2d",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.0321
+      },
+      "diagnostics": [],
+      "duration_seconds": 12.491428,
+      "project": "capnproto",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.008
+      },
+      "diagnostics": [],
+      "duration_seconds": 3.635444,
+      "project": "catch2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.628
+      },
+      "diagnostics": [],
+      "duration_seconds": 13.55811,
+      "project": "cppcheck",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.1967
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.558556,
+      "project": "curl",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.0015
+      },
+      "diagnostics": [],
+      "duration_seconds": 6.444722,
+      "project": "cxxopts",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 1.0081
+      },
+      "diagnostics": [
+        {
+          "column": 9,
+          "file": "src/htmlgen.cpp",
+          "line": 3043,
+          "message": "redundant condition 'dynamicMenus'",
+          "verdict": "TP"
+        },
+        {
+          "column": 7,
+          "file": "src/latexdocvisitor.cpp",
+          "line": 1007,
+          "message": "redundant condition 'pdfHyperlinks'",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 30.511123,
+      "project": "doxygen",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.127
+      },
+      "diagnostics": [],
+      "duration_seconds": 45.572929,
+      "project": "duckdb",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.0587
+      },
+      "diagnostics": [],
+      "duration_seconds": 25.103923,
+      "project": "flatbuffers",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.0248
+      },
+      "diagnostics": [],
+      "duration_seconds": 12.467417,
+      "project": "fmt",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.0314
+      },
+      "diagnostics": [],
+      "duration_seconds": 12.265336,
+      "project": "harfbuzz",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.0003
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.288881,
+      "project": "hidapi",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.0836
+      },
+      "diagnostics": [],
+      "duration_seconds": 1.556413,
+      "project": "libgit2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.0124
+      },
+      "diagnostics": [],
+      "duration_seconds": 5.784827,
+      "project": "libobjc2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.003
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.516147,
+      "project": "libsoundio",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.0236
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.820293,
+      "project": "libuv",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.0267
+      },
+      "diagnostics": [],
+      "duration_seconds": 4.753286,
+      "project": "libzmq",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 21.186
+      },
+      "diagnostics": [
+        {
+          "column": 5,
+          "file": "clang/lib/Sema/SemaType.cpp",
+          "line": 10045,
+          "message": "redundant condition 'FullySubstituted'",
+          "verdict": "TP"
+        },
+        {
+          "column": 7,
+          "file": "clang/lib/CodeGen/CGExprAgg.cpp",
+          "line": 1468,
+          "message": "redundant condition 'DtorKind'",
+          "verdict": "TP"
+        },
+        {
+          "column": 7,
+          "file": "clang/lib/CodeGen/CGExprAgg.cpp",
+          "line": 1870,
+          "message": "redundant condition 'dtorKind'",
+          "verdict": "TP"
+        },
+        {
+          "column": 7,
+          "file": "clang/lib/CodeGen/CGStmtOpenMP.cpp",
+          "line": 2896,
+          "message": "redundant condition 'UseOMPIRBuilder'",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 355.710954,
+      "project": "llvm-project",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.0348
+      },
+      "diagnostics": [],
+      "duration_seconds": 11.490557,
+      "project": "oatpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.0209
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.37451,
+      "project": "open62541",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.3275
+      },
+      "diagnostics": [],
+      "duration_seconds": 47.245266,
+      "project": "poco",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.0086
+      },
+      "diagnostics": [],
+      "duration_seconds": 12.318053,
+      "project": "re2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 1.0144
+      },
+      "diagnostics": [
+        {
+          "column": 17,
+          "file": "Simbody/src/SimbodyMatterSubsystemRep.cpp",
+          "line": 4348,
+          "message": "redundant condition 'diverged'",
+          "verdict": "TP"
+        },
+        {
+          "column": 17,
+          "file": "Simbody/src/SimbodyMatterSubsystemRep.cpp",
+          "line": 4877,
+          "message": "redundant condition 'diverged'",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 40.689832,
+      "project": "simbody",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.0018
+      },
+      "diagnostics": [],
+      "duration_seconds": 5.679998,
+      "project": "stdexec",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.0376
+      },
+      "diagnostics": [],
+      "duration_seconds": 7.560123,
+      "project": "symengine",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.0031
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.845866,
+      "project": "tinyspline",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.0707
+      },
+      "diagnostics": [],
+      "duration_seconds": 4.512831,
+      "project": "unicorn",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.0035
+      },
+      "diagnostics": [],
+      "duration_seconds": 3.023273,
+      "project": "yaml-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 3.5027
+      },
+      "diagnostics": [
+        {
+          "column": 17,
+          "file": "src/sat/sat_lookahead.cpp",
+          "line": 339,
+          "message": "redundant condition 'newbies'",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 201.270356,
+      "project": "z3",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-redundant-branch-condition": 0.0543
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.880739,
+      "project": "zstd",
+      "status": "COMPLETED"
+    }
+  ],
+  "runner_arch": "ARM64",
+  "started_at": "2026-12-22T23:48:00+00:00",
+  "status": "COMPLETED",
+  "toolchain": null
+}
