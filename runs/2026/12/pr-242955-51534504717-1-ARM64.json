@@ -1,0 +1,385 @@
+{
+  "artifact_url": "https://github.com/clang-tidy-infra/CTIT/actions/runs/51534504717/artifacts/17748473820",
+  "baseline": null,
+  "check_config": {},
+  "check_name": "readability-redundant-override",
+  "duration_seconds": 1605.779711,
+  "finished_at": "2026-12-24T07:45:25.779711Z",
+  "github_run_attempt": 1,
+  "github_run_id": 51534504717,
+  "llvm_revision": "e85184fd39d8545503a5163ba96ed0e75cba6438+patch:d71fbf5e10610315551b3343c1c2d4bef395a0c97423382e37698898cfe402af",
+  "pr_number": 242955,
+  "project_runs": [
+    {
+      "check_profile": {
+        "readability-redundant-override": 0.3266
+      },
+      "diagnostics": [],
+      "duration_seconds": 9.79135,
+      "project": "abseil-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "readability-redundant-override": 0.297
+      },
+      "diagnostics": [],
+      "duration_seconds": 22.487252,
+      "project": "assimp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "readability-redundant-override": 0.0413
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.692201,
+      "project": "box2d",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "readability-redundant-override": 0.7628
+      },
+      "diagnostics": [],
+      "duration_seconds": 21.538311,
+      "project": "capnproto",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "readability-redundant-override": 0.0438
+      },
+      "diagnostics": [],
+      "duration_seconds": 4.448152,
+      "project": "catch2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "readability-redundant-override": 0.4959
+      },
+      "diagnostics": [],
+      "duration_seconds": 12.718342,
+      "project": "cppcheck",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 2.507122,
+      "project": "curl",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "readability-redundant-override": 0.008
+      },
+      "diagnostics": [],
+      "duration_seconds": 7.170777,
+      "project": "cxxopts",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "readability-redundant-override": 1.3109
+      },
+      "diagnostics": [],
+      "duration_seconds": 30.22308,
+      "project": "doxygen",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "readability-redundant-override": 1.1297
+      },
+      "diagnostics": [
+        {
+          "column": 21,
+          "file": "src/parser/tableref/emptytableref.cpp",
+          "line": 8,
+          "message": "redundant override of 'Equals'",
+          "verdict": "TP"
+        },
+        {
+          "column": 21,
+          "file": "src/parser/tableref/emptytableref.cpp",
+          "line": 16,
+          "message": "redundant override of 'Serialize'",
+          "verdict": "TP"
+        },
+        {
+          "column": 28,
+          "file": "src/parser/expression/constant_expression.cpp",
+          "line": 22,
+          "message": "redundant override of 'Hash'",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 46.193886,
+      "project": "duckdb",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "readability-redundant-override": 0.4577
+      },
+      "diagnostics": [],
+      "duration_seconds": 39.22052,
+      "project": "flatbuffers",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "readability-redundant-override": 0.2465
+      },
+      "diagnostics": [],
+      "duration_seconds": 14.30675,
+      "project": "fmt",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "readability-redundant-override": 0.5234
+      },
+      "diagnostics": [],
+      "duration_seconds": 11.423303,
+      "project": "harfbuzz",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 0.311123,
+      "project": "hidapi",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 1.450615,
+      "project": "libgit2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "readability-redundant-override": 0.0058
+      },
+      "diagnostics": [],
+      "duration_seconds": 6.072124,
+      "project": "libobjc2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 0.683069,
+      "project": "libsoundio",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 0.827731,
+      "project": "libuv",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "readability-redundant-override": 0.117
+      },
+      "diagnostics": [],
+      "duration_seconds": 4.844282,
+      "project": "libzmq",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "readability-redundant-override": 81.7404
+      },
+      "diagnostics": [
+        {
+          "column": 31,
+          "file": "clang/lib/Analysis/PathDiagnostic.cpp",
+          "line": 1138,
+          "message": "redundant override of 'Profile'",
+          "verdict": "TP"
+        },
+        {
+          "column": 32,
+          "file": "clang/lib/Analysis/PathDiagnostic.cpp",
+          "line": 1142,
+          "message": "redundant override of 'Profile'",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 340.148763,
+      "project": "llvm-project",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "readability-redundant-override": 0.3026
+      },
+      "diagnostics": [],
+      "duration_seconds": 9.625372,
+      "project": "oatpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 2.655306,
+      "project": "open62541",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "readability-redundant-override": 1.3806
+      },
+      "diagnostics": [],
+      "duration_seconds": 48.994736,
+      "project": "poco",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "readability-redundant-override": 0.0482
+      },
+      "diagnostics": [],
+      "duration_seconds": 11.305858,
+      "project": "re2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "readability-redundant-override": 13.2842
+      },
+      "diagnostics": [
+        {
+          "column": 25,
+          "file": "Simbody/src/AssemblyCondition_OrientationSensors.cpp",
+          "line": 149,
+          "message": "redundant override of 'calcErrors'",
+          "verdict": "TP"
+        },
+        {
+          "column": 25,
+          "file": "Simbody/src/AssemblyCondition_OrientationSensors.cpp",
+          "line": 153,
+          "message": "redundant override of 'calcErrorJacobian'",
+          "verdict": "TP"
+        },
+        {
+          "column": 25,
+          "file": "Simbody/src/AssemblyCondition_OrientationSensors.cpp",
+          "line": 155,
+          "message": "redundant override of 'getNumErrors'",
+          "verdict": "TP"
+        },
+        {
+          "column": 14,
+          "file": "Simbody/src/AssemblyCondition_Markers.cpp",
+          "line": 141,
+          "message": "redundant override of 'calcErrors'",
+          "verdict": "TP"
+        },
+        {
+          "column": 14,
+          "file": "Simbody/src/AssemblyCondition_Markers.cpp",
+          "line": 145,
+          "message": "redundant override of 'calcErrorJacobian'",
+          "verdict": "TP"
+        },
+        {
+          "column": 14,
+          "file": "Simbody/src/AssemblyCondition_Markers.cpp",
+          "line": 147,
+          "message": "redundant override of 'getNumErrors'",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 42.472105,
+      "project": "simbody",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "readability-redundant-override": 0.0137
+      },
+      "diagnostics": [],
+      "duration_seconds": 9.307539,
+      "project": "stdexec",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "readability-redundant-override": 0.3448
+      },
+      "diagnostics": [],
+      "duration_seconds": 8.182905,
+      "project": "symengine",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "readability-redundant-override": 0.0012
+      },
+      "diagnostics": [],
+      "duration_seconds": 3.026074,
+      "project": "tinyspline",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 4.635286,
+      "project": "unicorn",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "readability-redundant-override": 0.0191
+      },
+      "diagnostics": [],
+      "duration_seconds": 3.402489,
+      "project": "yaml-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "readability-redundant-override": 27.5095
+      },
+      "diagnostics": [
+        {
+          "column": 14,
+          "file": "src/ast/simplifiers/bv_slice.h",
+          "line": 51,
+          "message": "redundant override of 'push'",
+          "verdict": "TP"
+        },
+        {
+          "column": 14,
+          "file": "src/ast/simplifiers/bv_slice.h",
+          "line": 52,
+          "message": "redundant override of 'pop'",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 204.145708,
+      "project": "z3",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 2.572982,
+      "project": "zstd",
+      "status": "COMPLETED"
+    }
+  ],
+  "runner_arch": "ARM64",
+  "started_at": "2026-12-24T07:18:40+00:00",
+  "status": "COMPLETED",
+  "toolchain": null
+}
