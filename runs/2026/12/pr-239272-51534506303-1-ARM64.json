@@ -1,0 +1,1038 @@
+{
+  "artifact_url": "https://github.com/clang-tidy-infra/CTIT/actions/runs/51534506303/artifacts/17756355982",
+  "baseline": null,
+  "check_config": {},
+  "check_name": "clang-analyzer-core.UnsequencedAccess",
+  "duration_seconds": 3731.841337,
+  "finished_at": "2026-12-24T09:38:34.841337Z",
+  "github_run_attempt": 1,
+  "github_run_id": 51534506303,
+  "llvm_revision": "e85184fd39d8545503a5163ba96ed0e75cba6438+patch:a38019978b82c5052c5ce05a894394d34f3c0f6c7a899b629a23f2557b0d889c",
+  "pr_number": 239272,
+  "project_runs": [
+    {
+      "check_profile": null,
+      "diagnostics": [
+        {
+          "column": 3,
+          "file": "absl/log/internal/vlog_config.cc",
+          "line": 207,
+          "message": "unsequenced write to and read from 'vmodule_info'",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 53.079814,
+      "project": "abseil-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [
+        {
+          "column": 13,
+          "file": "code/AssetLib/glTF/glTFAssetWriter.inl",
+          "line": 539,
+          "message": "unsequenced write to and read from 'docBuffer.stack_.stackTop_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 13,
+          "file": "code/AssetLib/glTF/glTFAssetWriter.inl",
+          "line": 580,
+          "message": "unsequenced write to and read from 'docBuffer.stack_.stackTop_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 13,
+          "file": "code/AssetLib/glTF2/glTF2AssetWriter.inl",
+          "line": 886,
+          "message": "unsequenced write to and read from 'docBuffer.stack_.stackTop_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 13,
+          "file": "code/AssetLib/glTF2/glTF2AssetWriter.inl",
+          "line": 951,
+          "message": "unsequenced write to and read from 'docBuffer.stack_.stackTop_'",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 65.820707,
+      "project": "assimp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 10.604408,
+      "project": "box2d",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 73.318061,
+      "project": "capnproto",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 12.312826,
+      "project": "catch2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 115.376985,
+      "project": "cppcheck",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 31.872954,
+      "project": "curl",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 35.819608,
+      "project": "cxxopts",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [
+        {
+          "column": 3,
+          "file": "deps/sqlite3/sqlite3.c",
+          "line": 126567,
+          "message": "unsequenced write to and read from 'str.nChar'",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 328.741222,
+      "project": "doxygen",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [
+        {
+          "column": 22,
+          "file": "benchmark/micro/cast.cpp",
+          "line": 192,
+          "message": "unsequenced write to and read from 'gen._M_p'",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 72.12249,
+      "project": "duckdb",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [
+        {
+          "column": 7,
+          "file": "tests/test.cpp",
+          "line": 249,
+          "message": "unsequenced write to and read from 'fbb.buf_.cur_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 15,
+          "file": "tests/test.cpp",
+          "line": 1506,
+          "message": "unsequenced write to and read from 'builder.buf_.cur_'",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 209.024871,
+      "project": "flatbuffers",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 150.737936,
+      "project": "fmt",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 17.644327,
+      "project": "harfbuzz",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 3.432851,
+      "project": "hidapi",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 18.806756,
+      "project": "libgit2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 10.480122,
+      "project": "libobjc2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 8.792738,
+      "project": "libsoundio",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 25.283617,
+      "project": "libuv",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 14.110282,
+      "project": "libzmq",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 13.940354,
+      "project": "oatpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [
+        {
+          "column": 12,
+          "file": "src/ua_types_encoding_xml.c",
+          "line": 541,
+          "message": "unsequenced write to and read from the field 'depth'",
+          "verdict": "TP"
+        },
+        {
+          "column": 16,
+          "file": "src/ua_types_encoding_json_105.c",
+          "line": 444,
+          "message": "unsequenced write to and read from the field 'pos'",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 18.85345,
+      "project": "open62541",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [
+        {
+          "column": 22,
+          "file": "dependencies/png/src/pngread.c",
+          "line": 2712,
+          "message": "unsequenced write to and read from the field 'file_encoding'",
+          "verdict": "TP"
+        },
+        {
+          "column": 3,
+          "file": "dependencies/sqlite3/src/sqlite3.c",
+          "line": 133018,
+          "message": "unsequenced write to and read from 'str.nChar'",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 428.299115,
+      "project": "poco",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 14.655289,
+      "project": "re2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [
+        {
+          "column": 24,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpAdaptiveMuUpdate.cpp",
+          "line": 265,
+          "message": "unsequenced write to and read from the field 'reference_count_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 20,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpAdaptiveMuUpdate.cpp",
+          "line": 606,
+          "message": "unsequenced write to and read from the field 'reference_count_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 19,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpAdaptiveMuUpdate.cpp",
+          "line": 607,
+          "message": "unsequenced write to and read from the field 'reference_count_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 20,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpAdaptiveMuUpdate.cpp",
+          "line": 608,
+          "message": "unsequenced write to and read from the field 'reference_count_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 20,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpAdaptiveMuUpdate.cpp",
+          "line": 738,
+          "message": "unsequenced write to and read from the field 'reference_count_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 19,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpAdaptiveMuUpdate.cpp",
+          "line": 740,
+          "message": "unsequenced write to and read from the field 'reference_count_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 13,
+          "file": "SimTKmath/tests/IntegratorTest.cpp",
+          "line": 156,
+          "message": "unsequenced write to and read from the field 'qVersion'",
+          "verdict": "TP"
+        },
+        {
+          "column": 9,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpBacktrackingLineSearch.cpp",
+          "line": 297,
+          "message": "unsequenced write to and read from the field 'reference_count_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 9,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpBacktrackingLineSearch.cpp",
+          "line": 1154,
+          "message": "unsequenced write to and read from the field 'reference_count_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 11,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpIpoptAlg.cpp",
+          "line": 621,
+          "message": "unsequenced write to and read from the field 'reference_count_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 11,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpIpoptAlg.cpp",
+          "line": 633,
+          "message": "unsequenced write to and read from the field 'reference_count_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 9,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpOptErrorConvCheck.cpp",
+          "line": 170,
+          "message": "unsequenced write to and read from the field 'reference_count_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 9,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpOptErrorConvCheck.cpp",
+          "line": 222,
+          "message": "unsequenced write to and read from the field 'reference_count_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 16,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpPDFullSpaceSolver.cpp",
+          "line": 433,
+          "message": "unsequenced write to and read from 'unique_tag_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 20,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpPDFullSpaceSolver.cpp",
+          "line": 473,
+          "message": "unsequenced write to and read from 'unique_tag_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpPDFullSpaceSolver.cpp",
+          "line": 559,
+          "message": "unsequenced write to and read from 'unique_tag_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpPDFullSpaceSolver.cpp",
+          "line": 560,
+          "message": "unsequenced write to and read from 'unique_tag_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpPDFullSpaceSolver.cpp",
+          "line": 561,
+          "message": "unsequenced write to and read from 'unique_tag_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 5,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpPDFullSpaceSolver.cpp",
+          "line": 562,
+          "message": "unsequenced write to and read from 'unique_tag_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 9,
+          "file": "Simbody/tests/TestFunctionBasedMobilizedBodies.cpp",
+          "line": 87,
+          "message": "unsequenced write to and read from the field 'qVersion'",
+          "verdict": "TP"
+        },
+        {
+          "column": 9,
+          "file": "Simbody/tests/TestFunctionBasedMobilizedBodies.cpp",
+          "line": 90,
+          "message": "unsequenced write to and read from the field 'uVersion'",
+          "verdict": "TP"
+        },
+        {
+          "column": 9,
+          "file": "Simbody/tests/TestFunctionBasedMobilizedBodies.cpp",
+          "line": 589,
+          "message": "unsequenced write to and read from the field 'qVersion'",
+          "verdict": "TP"
+        },
+        {
+          "column": 9,
+          "file": "Simbody/tests/TestFunctionBasedMobilizedBodies.cpp",
+          "line": 592,
+          "message": "unsequenced write to and read from the field 'uVersion'",
+          "verdict": "TP"
+        },
+        {
+          "column": 9,
+          "file": "Simbody/tests/TestFunctionBasedMobilizedBodies.cpp",
+          "line": 668,
+          "message": "unsequenced write to and read from the field 'qVersion'",
+          "verdict": "TP"
+        },
+        {
+          "column": 9,
+          "file": "Simbody/tests/TestFunctionBasedMobilizedBodies.cpp",
+          "line": 671,
+          "message": "unsequenced write to and read from the field 'uVersion'",
+          "verdict": "TP"
+        },
+        {
+          "column": 9,
+          "file": "Simbody/tests/TestFunctionBasedMobilizedBodies.cpp",
+          "line": 745,
+          "message": "unsequenced write to and read from the field 'qVersion'",
+          "verdict": "TP"
+        },
+        {
+          "column": 9,
+          "file": "Simbody/tests/TestFunctionBasedMobilizedBodies.cpp",
+          "line": 845,
+          "message": "unsequenced write to and read from the field 'qVersion'",
+          "verdict": "TP"
+        },
+        {
+          "column": 9,
+          "file": "Simbody/tests/TestFunctionBasedMobilizedBodies.cpp",
+          "line": 846,
+          "message": "unsequenced write to and read from the field 'uVersion'",
+          "verdict": "TP"
+        },
+        {
+          "column": 9,
+          "file": "Simbody/tests/TestFunctionBasedMobilizedBodies.cpp",
+          "line": 851,
+          "message": "unsequenced write to and read from the field 'qVersion'",
+          "verdict": "TP"
+        },
+        {
+          "column": 9,
+          "file": "Simbody/tests/TestFunctionBasedMobilizedBodies.cpp",
+          "line": 852,
+          "message": "unsequenced write to and read from the field 'uVersion'",
+          "verdict": "TP"
+        },
+        {
+          "column": 9,
+          "file": "Simbody/tests/TestFunctionBasedMobilizedBodies.cpp",
+          "line": 947,
+          "message": "unsequenced write to and read from the field 'qVersion'",
+          "verdict": "TP"
+        },
+        {
+          "column": 9,
+          "file": "Simbody/tests/TestFunctionBasedMobilizedBodies.cpp",
+          "line": 948,
+          "message": "unsequenced write to and read from the field 'uVersion'",
+          "verdict": "TP"
+        },
+        {
+          "column": 9,
+          "file": "Simbody/tests/TestFunctionBasedMobilizedBodies.cpp",
+          "line": 953,
+          "message": "unsequenced write to and read from the field 'qVersion'",
+          "verdict": "TP"
+        },
+        {
+          "column": 9,
+          "file": "Simbody/tests/TestFunctionBasedMobilizedBodies.cpp",
+          "line": 954,
+          "message": "unsequenced write to and read from the field 'uVersion'",
+          "verdict": "TP"
+        },
+        {
+          "column": 22,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpFilterLSAcceptor.cpp",
+          "line": 583,
+          "message": "unsequenced write to and read from the field 'reference_count_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 7,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpIpoptApplication.cpp",
+          "line": 710,
+          "message": "unsequenced write to and read from the field 'reference_count_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 14,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpDefaultIterateInitializer.cpp",
+          "line": 351,
+          "message": "unsequenced write to and read from 'unique_tag_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 9,
+          "file": "Simbody/tests/TestCustomMobilizedBodies.cpp",
+          "line": 354,
+          "message": "unsequenced write to and read from the field 'qVersion'",
+          "verdict": "TP"
+        },
+        {
+          "column": 9,
+          "file": "Simbody/tests/TestCustomMobilizedBodies.cpp",
+          "line": 357,
+          "message": "unsequenced write to and read from the field 'uVersion'",
+          "verdict": "TP"
+        },
+        {
+          "column": 11,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpIpoptCalculatedQuantities.cpp",
+          "line": 2605,
+          "message": "unsequenced write to and read from the field 'reference_count_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 9,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpIpoptCalculatedQuantities.cpp",
+          "line": 2613,
+          "message": "unsequenced write to and read from the field 'reference_count_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 7,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpIpoptCalculatedQuantities.cpp",
+          "line": 2720,
+          "message": "unsequenced write to and read from the field 'reference_count_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 12,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpIpoptCalculatedQuantities.cpp",
+          "line": 2924,
+          "message": "unsequenced write to and read from the field 'reference_count_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 12,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpIpoptCalculatedQuantities.cpp",
+          "line": 2994,
+          "message": "unsequenced write to and read from the field 'reference_count_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 13,
+          "file": "SimTKmath/Optimizers/src/IpOpt/IpIpoptCalculatedQuantities.cpp",
+          "line": 3244,
+          "message": "unsequenced write to and read from the field 'reference_count_'",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 179.754229,
+      "project": "simbody",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 7.955051,
+      "project": "stdexec",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [
+        {
+          "column": 19,
+          "file": "symengine/solve.cpp",
+          "line": 392,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 23,
+          "file": "symengine/solve.cpp",
+          "line": 415,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 17,
+          "file": "symengine/solve.cpp",
+          "line": 488,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 17,
+          "file": "symengine/functions.cpp",
+          "line": 125,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 20,
+          "file": "symengine/functions.cpp",
+          "line": 1217,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 20,
+          "file": "symengine/functions.cpp",
+          "line": 1225,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 20,
+          "file": "symengine/functions.cpp",
+          "line": 1231,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 20,
+          "file": "symengine/functions.cpp",
+          "line": 1242,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 20,
+          "file": "symengine/functions.cpp",
+          "line": 1250,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 20,
+          "file": "symengine/functions.cpp",
+          "line": 1256,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 20,
+          "file": "symengine/functions.cpp",
+          "line": 1264,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 20,
+          "file": "symengine/functions.cpp",
+          "line": 1270,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 20,
+          "file": "symengine/functions.cpp",
+          "line": 1287,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 12,
+          "file": "symengine/functions.cpp",
+          "line": 2817,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 16,
+          "file": "symengine/functions.cpp",
+          "line": 2817,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 20,
+          "file": "symengine/functions.cpp",
+          "line": 2834,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 20,
+          "file": "symengine/functions.cpp",
+          "line": 3044,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 24,
+          "file": "symengine/functions.cpp",
+          "line": 3044,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 20,
+          "file": "symengine/functions.cpp",
+          "line": 3056,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 24,
+          "file": "symengine/functions.cpp",
+          "line": 3056,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 20,
+          "file": "symengine/functions.cpp",
+          "line": 3127,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 24,
+          "file": "symengine/functions.cpp",
+          "line": 3127,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 20,
+          "file": "symengine/functions.cpp",
+          "line": 3140,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 24,
+          "file": "symengine/functions.cpp",
+          "line": 3140,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 12,
+          "file": "symengine/functions.cpp",
+          "line": 3237,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 16,
+          "file": "symengine/derivative.cpp",
+          "line": 65,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 20,
+          "file": "symengine/derivative.cpp",
+          "line": 77,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 16,
+          "file": "symengine/derivative.cpp",
+          "line": 90,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 19,
+          "file": "symengine/derivative.cpp",
+          "line": 269,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 19,
+          "file": "symengine/derivative.cpp",
+          "line": 275,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 33,
+          "file": "symengine/derivative.cpp",
+          "line": 288,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 15,
+          "file": "symengine/derivative.cpp",
+          "line": 315,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 15,
+          "file": "symengine/derivative.cpp",
+          "line": 329,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 13,
+          "file": "symengine/derivative.cpp",
+          "line": 493,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 23,
+          "file": "symengine/derivative.cpp",
+          "line": 531,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 19,
+          "file": "symengine/derivative.cpp",
+          "line": 538,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 19,
+          "file": "symengine/derivative.cpp",
+          "line": 544,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 24,
+          "file": "symengine/derivative.cpp",
+          "line": 558,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 33,
+          "file": "symengine/derivative.cpp",
+          "line": 559,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 24,
+          "file": "symengine/derivative.cpp",
+          "line": 567,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 33,
+          "file": "symengine/derivative.cpp",
+          "line": 568,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 19,
+          "file": "symengine/derivative.cpp",
+          "line": 575,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 19,
+          "file": "symengine/derivative.cpp",
+          "line": 587,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 37,
+          "file": "symengine/derivative.cpp",
+          "line": 596,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        },
+        {
+          "column": 41,
+          "file": "symengine/derivative.cpp",
+          "line": 605,
+          "message": "unsequenced write to and read from the field 'refcount_'",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 101.853764,
+      "project": "symengine",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 14.88069,
+      "project": "tinyspline",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [
+        {
+          "column": 5,
+          "file": "qemu/target/arm/translate-a64.c",
+          "line": 5110,
+          "message": "unsequenced write to and read from the field 'tmp_a64_count'",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 367.881798,
+      "project": "unicorn",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 8.257905,
+      "project": "yaml-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [
+        {
+          "column": 21,
+          "file": "src/math/lp/lp_bound_propagator.h",
+          "line": 178,
+          "message": "unsequenced write to and read from 'copies'",
+          "verdict": "TP"
+        },
+        {
+          "column": 21,
+          "file": "src/math/lp/lp_bound_propagator.h",
+          "line": 194,
+          "message": "unsequenced write to and read from 'copies'",
+          "verdict": "TP"
+        },
+        {
+          "column": 17,
+          "file": "src/ast/seq/seq_profile_abs.cpp",
+          "line": 202,
+          "message": "unsequenced write to and read from the field 'm_pk_budget'",
+          "verdict": "TP"
+        },
+        {
+          "column": 40,
+          "file": "src/parsers/smt2/smt2parser.cpp",
+          "line": 2542,
+          "message": "unsequenced write to and read from 'p.m_sort_stack.m_ptr'",
+          "verdict": "TP"
+        },
+        {
+          "column": 17,
+          "file": "src/parsers/smt2/smt2parser.cpp",
+          "line": 2633,
+          "message": "unsequenced write to and read from 'p.m_sort_stack.m_ptr'",
+          "verdict": "TP"
+        },
+        {
+          "column": 13,
+          "file": "src/parsers/smt2/smt2parser.cpp",
+          "line": 2769,
+          "message": "unsequenced write to and read from 'p.m_expr_stack.m_ptr'",
+          "verdict": "TP"
+        },
+        {
+          "column": 28,
+          "file": "src/math/dd/dd_pdd.cpp",
+          "line": 1033,
+          "message": "unsequenced write to and read from the field 'm_mark_level'",
+          "verdict": "TP"
+        },
+        {
+          "column": 20,
+          "file": "src/ast/datatype_decl_plugin.cpp",
+          "line": 1444,
+          "message": "unsequenced write to and read from the field 'm_plugin'",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 399.414772,
+      "project": "z3",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [
+        {
+          "column": 18,
+          "file": "programs/lorem.c",
+          "line": 200,
+          "message": "unsequenced write to and read from 'g_randRoot'",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 65.335572,
+      "project": "zstd",
+      "status": "COMPLETED"
+    }
+  ],
+  "runner_arch": "ARM64",
+  "started_at": "2026-12-24T08:36:23+00:00",
+  "status": "COMPLETED",
+  "toolchain": null
+}
