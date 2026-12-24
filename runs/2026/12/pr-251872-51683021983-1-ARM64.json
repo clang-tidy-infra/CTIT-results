@@ -1,0 +1,384 @@
+{
+  "artifact_url": "https://github.com/clang-tidy-infra/CTIT/actions/runs/51683021983/artifacts/17808294010",
+  "baseline": null,
+  "check_config": {},
+  "check_name": "performance-unnecessary-const-ref-param",
+  "duration_seconds": 1886.501458,
+  "finished_at": "2026-12-24T23:35:30.501458Z",
+  "github_run_attempt": 1,
+  "github_run_id": 51683021983,
+  "llvm_revision": "48bb29276c3a7e05e229688869d22f93e810cd42+patch:cb2ee321097198dbdbe6cc21d17f7be702c1a0e97bd845692268bf4bf81ff8ba",
+  "pr_number": 251872,
+  "project_runs": [
+    {
+      "check_profile": {
+        "performance-unnecessary-const-ref-param": 10.3047
+      },
+      "diagnostics": [],
+      "duration_seconds": 9.456139,
+      "project": "abseil-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-unnecessary-const-ref-param": 21.2322
+      },
+      "diagnostics": [],
+      "duration_seconds": 21.891297,
+      "project": "assimp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-unnecessary-const-ref-param": 0.3176
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.569231,
+      "project": "box2d",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-unnecessary-const-ref-param": 9.6352
+      },
+      "diagnostics": [],
+      "duration_seconds": 12.896479,
+      "project": "capnproto",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-unnecessary-const-ref-param": 3.6913
+      },
+      "diagnostics": [],
+      "duration_seconds": 3.921664,
+      "project": "catch2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-unnecessary-const-ref-param": 14.4009
+      },
+      "diagnostics": [],
+      "duration_seconds": 15.345049,
+      "project": "cppcheck",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 2.225864,
+      "project": "curl",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-unnecessary-const-ref-param": 0.4542
+      },
+      "diagnostics": [],
+      "duration_seconds": 4.218484,
+      "project": "cxxopts",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-unnecessary-const-ref-param": 75.8833
+      },
+      "diagnostics": [
+        {
+          "column": 64,
+          "file": "src/markdown.cpp",
+          "line": 108,
+          "message": "the parameter 'data' of type 'std::string_view' (aka 'basic_string_view<char>') is cheap to copy; consider passing it by value instead of by const reference",
+          "verdict": null
+        }
+      ],
+      "duration_seconds": 28.091504,
+      "project": "doxygen",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-unnecessary-const-ref-param": 72.8872
+      },
+      "diagnostics": [],
+      "duration_seconds": 40.37395,
+      "project": "duckdb",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-unnecessary-const-ref-param": 11.4449
+      },
+      "diagnostics": [],
+      "duration_seconds": 22.626714,
+      "project": "flatbuffers",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-unnecessary-const-ref-param": 2.8354
+      },
+      "diagnostics": [],
+      "duration_seconds": 8.498241,
+      "project": "fmt",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-unnecessary-const-ref-param": 2.2275
+      },
+      "diagnostics": [],
+      "duration_seconds": 13.296315,
+      "project": "harfbuzz",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 0.296495,
+      "project": "hidapi",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 1.151502,
+      "project": "libgit2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-unnecessary-const-ref-param": 0.3839
+      },
+      "diagnostics": [],
+      "duration_seconds": 3.832992,
+      "project": "libobjc2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 0.462145,
+      "project": "libsoundio",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 0.658857,
+      "project": "libuv",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-unnecessary-const-ref-param": 5.2217
+      },
+      "diagnostics": [],
+      "duration_seconds": 3.927559,
+      "project": "libzmq",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-unnecessary-const-ref-param": 1366.1426
+      },
+      "diagnostics": [
+        {
+          "column": 51,
+          "file": "llvm/include/llvm/Support/raw_ostream.h",
+          "line": 266,
+          "message": "the parameter 'Str' of type 'std::string_view' (aka 'basic_string_view<char>') is cheap to copy; consider passing it by value instead of by const reference",
+          "verdict": null
+        },
+        {
+          "column": 46,
+          "file": "llvm/include/llvm/ADT/Twine.h",
+          "line": 281,
+          "message": "the parameter 'Str' of type 'std::string_view' (aka 'basic_string_view<char>') is cheap to copy; consider passing it by value instead of by const reference",
+          "verdict": null
+        }
+      ],
+      "duration_seconds": 391.791304,
+      "project": "llvm-project",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-unnecessary-const-ref-param": 9.9884
+      },
+      "diagnostics": [],
+      "duration_seconds": 8.580566,
+      "project": "oatpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 2.007902,
+      "project": "open62541",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-unnecessary-const-ref-param": 56.477
+      },
+      "diagnostics": [
+        {
+          "column": 71,
+          "file": "Foundation/include/Poco/Debugger.h",
+          "line": 66,
+          "message": "the parameter 'fileName' of type 'std::string_view' (aka 'basic_string_view<char>') is cheap to copy; consider passing it by value instead of by const reference",
+          "verdict": null
+        },
+        {
+          "column": 85,
+          "file": "dependencies/quill/include/quill/backend/BackendWorker.h",
+          "line": 926,
+          "message": "the parameter 'thread_id' of type 'std::string_view' (aka 'basic_string_view<char>') is cheap to copy; consider passing it by value instead of by const reference",
+          "verdict": null
+        },
+        {
+          "column": 85,
+          "file": "dependencies/quill/include/quill/backend/BackendWorker.h",
+          "line": 927,
+          "message": "the parameter 'thread_name' of type 'std::string_view' (aka 'basic_string_view<char>') is cheap to copy; consider passing it by value instead of by const reference",
+          "verdict": null
+        },
+        {
+          "column": 73,
+          "file": "dependencies/quill/include/quill/backend/BackendWorker.h",
+          "line": 978,
+          "message": "the parameter 'thread_id' of type 'std::string_view' (aka 'basic_string_view<char>') is cheap to copy; consider passing it by value instead of by const reference",
+          "verdict": null
+        },
+        {
+          "column": 73,
+          "file": "dependencies/quill/include/quill/backend/BackendWorker.h",
+          "line": 979,
+          "message": "the parameter 'thread_name' of type 'std::string_view' (aka 'basic_string_view<char>') is cheap to copy; consider passing it by value instead of by const reference",
+          "verdict": null
+        },
+        {
+          "column": 73,
+          "file": "dependencies/quill/include/quill/backend/BackendWorker.h",
+          "line": 980,
+          "message": "the parameter 'log_level_description' of type 'std::string_view' (aka 'basic_string_view<char>') is cheap to copy; consider passing it by value instead of by const reference",
+          "verdict": null
+        },
+        {
+          "column": 73,
+          "file": "dependencies/quill/include/quill/backend/BackendWorker.h",
+          "line": 981,
+          "message": "the parameter 'log_level_short_code' of type 'std::string_view' (aka 'basic_string_view<char>') is cheap to copy; consider passing it by value instead of by const reference",
+          "verdict": null
+        },
+        {
+          "column": 73,
+          "file": "dependencies/quill/include/quill/backend/BackendWorker.h",
+          "line": 982,
+          "message": "the parameter 'log_message' of type 'std::string_view' (aka 'basic_string_view<char>') is cheap to copy; consider passing it by value instead of by const reference",
+          "verdict": null
+        },
+        {
+          "column": 66,
+          "file": "dependencies/quill/include/quill/backend/BacktraceStorage.h",
+          "line": 34,
+          "message": "the parameter 'thread_id' of type 'std::string_view' (aka 'basic_string_view<char>') is cheap to copy; consider passing it by value instead of by const reference",
+          "verdict": null
+        },
+        {
+          "column": 101,
+          "file": "dependencies/quill/include/quill/backend/BacktraceStorage.h",
+          "line": 34,
+          "message": "the parameter 'thread_name' of type 'std::string_view' (aka 'basic_string_view<char>') is cheap to copy; consider passing it by value instead of by const reference",
+          "verdict": null
+        }
+      ],
+      "duration_seconds": 36.03644,
+      "project": "poco",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-unnecessary-const-ref-param": 2.4378
+      },
+      "diagnostics": [],
+      "duration_seconds": 11.77719,
+      "project": "re2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-unnecessary-const-ref-param": 131.2735
+      },
+      "diagnostics": [],
+      "duration_seconds": 38.369543,
+      "project": "simbody",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-unnecessary-const-ref-param": 0.1947
+      },
+      "diagnostics": [],
+      "duration_seconds": 5.73875,
+      "project": "stdexec",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-unnecessary-const-ref-param": 6.8162
+      },
+      "diagnostics": [],
+      "duration_seconds": 6.045383,
+      "project": "symengine",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-unnecessary-const-ref-param": 0.1095
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.053717,
+      "project": "tinyspline",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 3.315566,
+      "project": "unicorn",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-unnecessary-const-ref-param": 1.1533
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.348635,
+      "project": "yaml-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "performance-unnecessary-const-ref-param": 644.4011
+      },
+      "diagnostics": [],
+      "duration_seconds": 193.065113,
+      "project": "z3",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 1.845879,
+      "project": "zstd",
+      "status": "COMPLETED"
+    }
+  ],
+  "runner_arch": "ARM64",
+  "started_at": "2026-12-24T23:04:04+00:00",
+  "status": "COMPLETED",
+  "toolchain": null
+}
