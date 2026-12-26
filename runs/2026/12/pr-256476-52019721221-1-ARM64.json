@@ -1,0 +1,290 @@
+{
+  "artifact_url": "https://github.com/clang-tidy-infra/CTIT/actions/runs/52019721221/artifacts/17941022804",
+  "baseline": null,
+  "check_config": {},
+  "check_name": "bugprone-unique-ptr-non-virtual-destructor",
+  "duration_seconds": 1440.79154,
+  "finished_at": "2026-12-26T23:06:36.791540Z",
+  "github_run_attempt": 1,
+  "github_run_id": 52019721221,
+  "llvm_revision": "5564ece0230d83ff4b3717f226aff13db548a10c+patch:8789e8016b62bf67694a083bb8d2ce8b7f1cc156470b37ee08514becc8da6a94",
+  "pr_number": 256476,
+  "project_runs": [
+    {
+      "check_profile": {
+        "bugprone-unique-ptr-non-virtual-destructor": 0.1413
+      },
+      "diagnostics": [],
+      "duration_seconds": 9.84588,
+      "project": "abseil-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unique-ptr-non-virtual-destructor": 0.2103
+      },
+      "diagnostics": [],
+      "duration_seconds": 29.477764,
+      "project": "assimp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unique-ptr-non-virtual-destructor": 0.0136
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.798626,
+      "project": "box2d",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unique-ptr-non-virtual-destructor": 0.4732
+      },
+      "diagnostics": [],
+      "duration_seconds": 20.607532,
+      "project": "capnproto",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unique-ptr-non-virtual-destructor": 0.0199
+      },
+      "diagnostics": [],
+      "duration_seconds": 4.962367,
+      "project": "catch2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unique-ptr-non-virtual-destructor": 0.5291
+      },
+      "diagnostics": [],
+      "duration_seconds": 14.560676,
+      "project": "cppcheck",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 2.309757,
+      "project": "curl",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unique-ptr-non-virtual-destructor": 0.0085
+      },
+      "diagnostics": [],
+      "duration_seconds": 6.529584,
+      "project": "cxxopts",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unique-ptr-non-virtual-destructor": 0.6626
+      },
+      "diagnostics": [],
+      "duration_seconds": 35.454548,
+      "project": "doxygen",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unique-ptr-non-virtual-destructor": 0.7752
+      },
+      "diagnostics": [],
+      "duration_seconds": 50.566368,
+      "project": "duckdb",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unique-ptr-non-virtual-destructor": 0.3061
+      },
+      "diagnostics": [],
+      "duration_seconds": 36.606157,
+      "project": "flatbuffers",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unique-ptr-non-virtual-destructor": 0.1892
+      },
+      "diagnostics": [],
+      "duration_seconds": 10.787093,
+      "project": "fmt",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unique-ptr-non-virtual-destructor": 0.3661
+      },
+      "diagnostics": [],
+      "duration_seconds": 19.174498,
+      "project": "harfbuzz",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 0.242009,
+      "project": "hidapi",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 1.56029,
+      "project": "libgit2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unique-ptr-non-virtual-destructor": 0.0035
+      },
+      "diagnostics": [],
+      "duration_seconds": 5.901188,
+      "project": "libobjc2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 0.549747,
+      "project": "libsoundio",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 0.808917,
+      "project": "libuv",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unique-ptr-non-virtual-destructor": 0.0277
+      },
+      "diagnostics": [],
+      "duration_seconds": 4.739467,
+      "project": "libzmq",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unique-ptr-non-virtual-destructor": 52.8173
+      },
+      "diagnostics": [],
+      "duration_seconds": 343.310665,
+      "project": "llvm-project",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unique-ptr-non-virtual-destructor": 0.1459
+      },
+      "diagnostics": [],
+      "duration_seconds": 9.813928,
+      "project": "oatpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 2.573641,
+      "project": "open62541",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unique-ptr-non-virtual-destructor": 0.57
+      },
+      "diagnostics": [],
+      "duration_seconds": 42.357145,
+      "project": "poco",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unique-ptr-non-virtual-destructor": 0.028
+      },
+      "diagnostics": [],
+      "duration_seconds": 10.706324,
+      "project": "re2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unique-ptr-non-virtual-destructor": 5.4612
+      },
+      "diagnostics": [],
+      "duration_seconds": 43.487625,
+      "project": "simbody",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unique-ptr-non-virtual-destructor": 0.0075
+      },
+      "diagnostics": [],
+      "duration_seconds": 6.329889,
+      "project": "stdexec",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unique-ptr-non-virtual-destructor": 0.2319
+      },
+      "diagnostics": [],
+      "duration_seconds": 8.949639,
+      "project": "symengine",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unique-ptr-non-virtual-destructor": 0.0007
+      },
+      "diagnostics": [],
+      "duration_seconds": 3.143348,
+      "project": "tinyspline",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 4.181346,
+      "project": "unicorn",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unique-ptr-non-virtual-destructor": 0.0157
+      },
+      "diagnostics": [],
+      "duration_seconds": 3.280793,
+      "project": "yaml-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-unique-ptr-non-virtual-destructor": 12.3817
+      },
+      "diagnostics": [],
+      "duration_seconds": 197.440258,
+      "project": "z3",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 2.629705,
+      "project": "zstd",
+      "status": "COMPLETED"
+    }
+  ],
+  "runner_arch": "ARM64",
+  "started_at": "2026-12-26T22:42:36+00:00",
+  "status": "COMPLETED",
+  "toolchain": null
+}
