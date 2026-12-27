@@ -1,0 +1,620 @@
+{
+  "artifact_url": "https://github.com/clang-tidy-infra/CTIT/actions/runs/52122780284/artifacts/17983841236",
+  "baseline": {
+    "llvm_revision": "5564ece0230d83ff4b3717f226aff13db548a10c",
+    "project_runs": [
+      {
+        "check_profile": {
+          "misc-static-assert": 9.7777
+        },
+        "diagnostics": [],
+        "duration_seconds": 11.43561,
+        "project": "abseil-cpp",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 20.3702
+        },
+        "diagnostics": [],
+        "duration_seconds": 25.568082,
+        "project": "assimp",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 0.2523
+        },
+        "diagnostics": [],
+        "duration_seconds": 0.56844,
+        "project": "box2d",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 6.8851
+        },
+        "diagnostics": [],
+        "duration_seconds": 15.451792,
+        "project": "capnproto",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 3.266
+        },
+        "diagnostics": [],
+        "duration_seconds": 4.001692,
+        "project": "catch2",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 13.4855
+        },
+        "diagnostics": [],
+        "duration_seconds": 13.307736,
+        "project": "cppcheck",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 6.1629
+        },
+        "diagnostics": [],
+        "duration_seconds": 3.344198,
+        "project": "curl",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 0.4571
+        },
+        "diagnostics": [],
+        "duration_seconds": 6.13536,
+        "project": "cxxopts",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 31.0421
+        },
+        "diagnostics": [],
+        "duration_seconds": 29.768158,
+        "project": "doxygen",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 68.8736
+        },
+        "diagnostics": [],
+        "duration_seconds": 47.973881,
+        "project": "duckdb",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 10.3875
+        },
+        "diagnostics": [],
+        "duration_seconds": 32.615929,
+        "project": "flatbuffers",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 2.6118
+        },
+        "diagnostics": [],
+        "duration_seconds": 12.575556,
+        "project": "fmt",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 1.8337
+        },
+        "diagnostics": [],
+        "duration_seconds": 17.259281,
+        "project": "harfbuzz",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 0.0044
+        },
+        "diagnostics": [],
+        "duration_seconds": 0.307337,
+        "project": "hidapi",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 1.468611,
+        "project": "libgit2",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 0.6508
+        },
+        "diagnostics": [],
+        "duration_seconds": 5.245462,
+        "project": "libobjc2",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 0.036
+        },
+        "diagnostics": [],
+        "duration_seconds": 0.500737,
+        "project": "libsoundio",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 0.4499
+        },
+        "diagnostics": [],
+        "duration_seconds": 0.80206,
+        "project": "libuv",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 4.608
+        },
+        "diagnostics": [],
+        "duration_seconds": 4.541448,
+        "project": "libzmq",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 1260.8903
+        },
+        "diagnostics": [
+          {
+            "column": 5,
+            "file": "clang/include/clang/Basic/IdentifierTable.h",
+            "line": 404,
+            "message": "found assert() that could be replaced by static_assert()",
+            "verdict": null
+          },
+          {
+            "column": 5,
+            "file": "clang/include/clang/Basic/IdentifierTable.h",
+            "line": 411,
+            "message": "found assert() that could be replaced by static_assert()",
+            "verdict": null
+          }
+        ],
+        "duration_seconds": 396.767394,
+        "project": "llvm-project",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 9.0667
+        },
+        "diagnostics": [],
+        "duration_seconds": 8.798386,
+        "project": "oatpp",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 2.626883,
+        "project": "open62541",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 55.1244
+        },
+        "diagnostics": [],
+        "duration_seconds": 45.284101,
+        "project": "poco",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 2.4436
+        },
+        "diagnostics": [],
+        "duration_seconds": 12.814614,
+        "project": "re2",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 73.9547
+        },
+        "diagnostics": [],
+        "duration_seconds": 44.44209,
+        "project": "simbody",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 0.2111
+        },
+        "diagnostics": [],
+        "duration_seconds": 8.593975,
+        "project": "stdexec",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 6.1235
+        },
+        "diagnostics": [],
+        "duration_seconds": 8.298839,
+        "project": "symengine",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 0.0711
+        },
+        "diagnostics": [],
+        "duration_seconds": 2.777712,
+        "project": "tinyspline",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 2.4232
+        },
+        "diagnostics": [],
+        "duration_seconds": 4.999399,
+        "project": "unicorn",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 1.0782
+        },
+        "diagnostics": [],
+        "duration_seconds": 2.984536,
+        "project": "yaml-cpp",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 277.3326
+        },
+        "diagnostics": [],
+        "duration_seconds": 211.268639,
+        "project": "z3",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "misc-static-assert": 1.2036
+        },
+        "diagnostics": [],
+        "duration_seconds": 2.205203,
+        "project": "zstd",
+        "status": "COMPLETED"
+      }
+    ]
+  },
+  "check_config": {},
+  "check_name": "misc-static-assert",
+  "duration_seconds": 2571.283223,
+  "finished_at": "2026-12-27T15:11:45.283223Z",
+  "github_run_attempt": 1,
+  "github_run_id": 52122780284,
+  "llvm_revision": "5564ece0230d83ff4b3717f226aff13db548a10c+patch:7478aa9d3127bfe66f4fd85a778da4585d844f69625d02aa470b4e562c4bfa44",
+  "pr_number": 254699,
+  "project_runs": [
+    {
+      "check_profile": {
+        "misc-static-assert": 9.8857
+      },
+      "diagnostics": [],
+      "duration_seconds": 12.195776,
+      "project": "abseil-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 20.4379
+      },
+      "diagnostics": [],
+      "duration_seconds": 18.614077,
+      "project": "assimp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 0.2504
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.640862,
+      "project": "box2d",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 7.0042
+      },
+      "diagnostics": [],
+      "duration_seconds": 18.295266,
+      "project": "capnproto",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 3.2679
+      },
+      "diagnostics": [],
+      "duration_seconds": 4.536497,
+      "project": "catch2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 13.6173
+      },
+      "diagnostics": [],
+      "duration_seconds": 14.665177,
+      "project": "cppcheck",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 8.5385
+      },
+      "diagnostics": [],
+      "duration_seconds": 3.007862,
+      "project": "curl",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 0.457
+      },
+      "diagnostics": [],
+      "duration_seconds": 5.124792,
+      "project": "cxxopts",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 30.7669
+      },
+      "diagnostics": [],
+      "duration_seconds": 32.637839,
+      "project": "doxygen",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 68.4492
+      },
+      "diagnostics": [],
+      "duration_seconds": 48.168572,
+      "project": "duckdb",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 10.4002
+      },
+      "diagnostics": [],
+      "duration_seconds": 32.737937,
+      "project": "flatbuffers",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 2.711
+      },
+      "diagnostics": [],
+      "duration_seconds": 11.650104,
+      "project": "fmt",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 1.8979
+      },
+      "diagnostics": [],
+      "duration_seconds": 13.913199,
+      "project": "harfbuzz",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 0.0048
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.29075,
+      "project": "hidapi",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 1.410839,
+      "project": "libgit2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 0.6585
+      },
+      "diagnostics": [],
+      "duration_seconds": 5.458544,
+      "project": "libobjc2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 0.0349
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.508549,
+      "project": "libsoundio",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 0.4544
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.928744,
+      "project": "libuv",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 4.616
+      },
+      "diagnostics": [],
+      "duration_seconds": 5.149283,
+      "project": "libzmq",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 1265.5591
+      },
+      "diagnostics": [
+        {
+          "column": 5,
+          "file": "clang/include/clang/Basic/IdentifierTable.h",
+          "line": 404,
+          "message": "found assert() that could be replaced by static_assert()",
+          "verdict": null
+        },
+        {
+          "column": 5,
+          "file": "clang/include/clang/Basic/IdentifierTable.h",
+          "line": 411,
+          "message": "found assert() that could be replaced by static_assert()",
+          "verdict": null
+        }
+      ],
+      "duration_seconds": 407.390468,
+      "project": "llvm-project",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 9.2613
+      },
+      "diagnostics": [],
+      "duration_seconds": 7.564394,
+      "project": "oatpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 2.467297,
+      "project": "open62541",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 56.1743
+      },
+      "diagnostics": [],
+      "duration_seconds": 48.601573,
+      "project": "poco",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 2.4696
+      },
+      "diagnostics": [],
+      "duration_seconds": 13.431794,
+      "project": "re2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 73.6222
+      },
+      "diagnostics": [],
+      "duration_seconds": 46.882167,
+      "project": "simbody",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 0.2239
+      },
+      "diagnostics": [],
+      "duration_seconds": 8.534515,
+      "project": "stdexec",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 6.0938
+      },
+      "diagnostics": [],
+      "duration_seconds": 8.136175,
+      "project": "symengine",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 0.0634
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.386713,
+      "project": "tinyspline",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 2.4637
+      },
+      "diagnostics": [],
+      "duration_seconds": 4.790746,
+      "project": "unicorn",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 1.1043
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.985845,
+      "project": "yaml-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 279.0487
+      },
+      "diagnostics": [],
+      "duration_seconds": 212.097101,
+      "project": "z3",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "misc-static-assert": 1.2546
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.103445,
+      "project": "zstd",
+      "status": "COMPLETED"
+    }
+  ],
+  "runner_arch": "ARM64",
+  "started_at": "2026-12-27T14:28:54+00:00",
+  "status": "COMPLETED",
+  "toolchain": null
+}
