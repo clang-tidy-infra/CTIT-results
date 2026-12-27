@@ -1,0 +1,652 @@
+{
+  "artifact_url": "https://github.com/clang-tidy-infra/CTIT/actions/runs/52072204694/artifacts/17962334312",
+  "baseline": {
+    "llvm_revision": "5564ece0230d83ff4b3717f226aff13db548a10c",
+    "project_runs": [
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.0596
+        },
+        "diagnostics": [
+          {
+            "column": 8,
+            "file": "absl/flags/internal/flag.h",
+            "line": 265,
+            "message": "tagged union has more data members (13) than tags (3)!",
+            "verdict": null
+          }
+        ],
+        "duration_seconds": 9.833446,
+        "project": "abseil-cpp",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.0767
+        },
+        "diagnostics": [],
+        "duration_seconds": 17.9533,
+        "project": "assimp",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.0093
+        },
+        "diagnostics": [],
+        "duration_seconds": 0.69269,
+        "project": "box2d",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.1873
+        },
+        "diagnostics": [],
+        "duration_seconds": 15.667824,
+        "project": "capnproto",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.0171
+        },
+        "diagnostics": [],
+        "duration_seconds": 4.584224,
+        "project": "catch2",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.099
+        },
+        "diagnostics": [],
+        "duration_seconds": 14.377955,
+        "project": "cppcheck",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.146
+        },
+        "diagnostics": [],
+        "duration_seconds": 2.483227,
+        "project": "curl",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.001
+        },
+        "diagnostics": [],
+        "duration_seconds": 5.185235,
+        "project": "cxxopts",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.2014
+        },
+        "diagnostics": [],
+        "duration_seconds": 28.966542,
+        "project": "doxygen",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.3844
+        },
+        "diagnostics": [],
+        "duration_seconds": 48.479108,
+        "project": "duckdb",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.0598
+        },
+        "diagnostics": [],
+        "duration_seconds": 27.987792,
+        "project": "flatbuffers",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.0298
+        },
+        "diagnostics": [
+          {
+            "column": 33,
+            "file": "include/fmt/compile.h",
+            "line": 20,
+            "message": "tagged union has more data members (3) than tags (1)!",
+            "verdict": "FP"
+          }
+        ],
+        "duration_seconds": 10.378112,
+        "project": "fmt",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.1153
+        },
+        "diagnostics": [],
+        "duration_seconds": 14.514043,
+        "project": "harfbuzz",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.0001
+        },
+        "diagnostics": [],
+        "duration_seconds": 0.317241,
+        "project": "hidapi",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.0628
+        },
+        "diagnostics": [],
+        "duration_seconds": 1.510257,
+        "project": "libgit2",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.0082
+        },
+        "diagnostics": [],
+        "duration_seconds": 4.991266,
+        "project": "libobjc2",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.0026
+        },
+        "diagnostics": [],
+        "duration_seconds": 0.492776,
+        "project": "libsoundio",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.0354
+        },
+        "diagnostics": [],
+        "duration_seconds": 0.727419,
+        "project": "libuv",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.0477
+        },
+        "diagnostics": [],
+        "duration_seconds": 5.458857,
+        "project": "libzmq",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 37.735
+        },
+        "diagnostics": [
+          {
+            "column": 9,
+            "file": "clang/include/clang/Serialization/ASTWriter.h",
+            "line": 385,
+            "message": "tagged union has more data members (6) than tags (0)!",
+            "verdict": null
+          },
+          {
+            "column": 7,
+            "file": "clang/include/clang/Tooling/Refactoring/Rename/SymbolOccurrences.h",
+            "line": 39,
+            "message": "tagged union has more data members (2) than tags (1)!",
+            "verdict": null
+          }
+        ],
+        "duration_seconds": 350.46684,
+        "project": "llvm-project",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.0999
+        },
+        "diagnostics": [],
+        "duration_seconds": 9.533517,
+        "project": "oatpp",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.1059
+        },
+        "diagnostics": [],
+        "duration_seconds": 2.561276,
+        "project": "open62541",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.2811
+        },
+        "diagnostics": [],
+        "duration_seconds": 46.965004,
+        "project": "poco",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.0094
+        },
+        "diagnostics": [],
+        "duration_seconds": 14.79791,
+        "project": "re2",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 2.1739
+        },
+        "diagnostics": [],
+        "duration_seconds": 42.368992,
+        "project": "simbody",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.0042
+        },
+        "diagnostics": [],
+        "duration_seconds": 6.883991,
+        "project": "stdexec",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.0461
+        },
+        "diagnostics": [],
+        "duration_seconds": 7.8954,
+        "project": "symengine",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.0014
+        },
+        "diagnostics": [],
+        "duration_seconds": 2.43825,
+        "project": "tinyspline",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.0685
+        },
+        "diagnostics": [],
+        "duration_seconds": 4.541555,
+        "project": "unicorn",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.0052
+        },
+        "diagnostics": [],
+        "duration_seconds": 2.788484,
+        "project": "yaml-cpp",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 3.9428
+        },
+        "diagnostics": [],
+        "duration_seconds": 207.422496,
+        "project": "z3",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-tagged-union-member-count": 0.0083
+        },
+        "diagnostics": [],
+        "duration_seconds": 2.424814,
+        "project": "zstd",
+        "status": "COMPLETED"
+      }
+    ]
+  },
+  "check_config": {},
+  "check_name": "bugprone-tagged-union-member-count",
+  "duration_seconds": 2400.236912,
+  "finished_at": "2026-12-27T07:41:08.236912Z",
+  "github_run_attempt": 1,
+  "github_run_id": 52072204694,
+  "llvm_revision": "5564ece0230d83ff4b3717f226aff13db548a10c+patch:d49f4fedd0077851642d7152f9eade38d5753895ea986e5c859d4d63605d107e",
+  "pr_number": 256422,
+  "project_runs": [
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.0577
+      },
+      "diagnostics": [
+        {
+          "column": 8,
+          "file": "absl/flags/internal/flag.h",
+          "line": 265,
+          "message": "tagged union has more data members (13) than tags (3)!",
+          "verdict": null
+        }
+      ],
+      "duration_seconds": 10.156886,
+      "project": "abseil-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.0782
+      },
+      "diagnostics": [],
+      "duration_seconds": 28.22239,
+      "project": "assimp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.009
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.652579,
+      "project": "box2d",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.1867
+      },
+      "diagnostics": [],
+      "duration_seconds": 15.511828,
+      "project": "capnproto",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.0171
+      },
+      "diagnostics": [],
+      "duration_seconds": 3.962167,
+      "project": "catch2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.0954
+      },
+      "diagnostics": [],
+      "duration_seconds": 12.447053,
+      "project": "cppcheck",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.147
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.38233,
+      "project": "curl",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.0014
+      },
+      "diagnostics": [],
+      "duration_seconds": 5.587008,
+      "project": "cxxopts",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.2034
+      },
+      "diagnostics": [],
+      "duration_seconds": 30.002067,
+      "project": "doxygen",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.3957
+      },
+      "diagnostics": [],
+      "duration_seconds": 47.752497,
+      "project": "duckdb",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.0591
+      },
+      "diagnostics": [],
+      "duration_seconds": 29.299333,
+      "project": "flatbuffers",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.0325
+      },
+      "diagnostics": [],
+      "duration_seconds": 10.436643,
+      "project": "fmt",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.1204
+      },
+      "diagnostics": [],
+      "duration_seconds": 14.546238,
+      "project": "harfbuzz",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.0001
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.319226,
+      "project": "hidapi",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.0621
+      },
+      "diagnostics": [],
+      "duration_seconds": 1.467913,
+      "project": "libgit2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.0078
+      },
+      "diagnostics": [],
+      "duration_seconds": 4.918172,
+      "project": "libobjc2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.0026
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.460687,
+      "project": "libsoundio",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.0352
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.775671,
+      "project": "libuv",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.0484
+      },
+      "diagnostics": [],
+      "duration_seconds": 5.112088,
+      "project": "libzmq",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 37.5181
+      },
+      "diagnostics": [
+        {
+          "column": 9,
+          "file": "clang/include/clang/Serialization/ASTWriter.h",
+          "line": 385,
+          "message": "tagged union has more data members (6) than tags (0)!",
+          "verdict": null
+        },
+        {
+          "column": 7,
+          "file": "clang/include/clang/Tooling/Refactoring/Rename/SymbolOccurrences.h",
+          "line": 39,
+          "message": "tagged union has more data members (2) than tags (1)!",
+          "verdict": null
+        }
+      ],
+      "duration_seconds": 370.956636,
+      "project": "llvm-project",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.0985
+      },
+      "diagnostics": [],
+      "duration_seconds": 10.730116,
+      "project": "oatpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.1052
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.461429,
+      "project": "open62541",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.2765
+      },
+      "diagnostics": [],
+      "duration_seconds": 45.384473,
+      "project": "poco",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.0095
+      },
+      "diagnostics": [],
+      "duration_seconds": 14.67181,
+      "project": "re2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 2.1696
+      },
+      "diagnostics": [],
+      "duration_seconds": 42.230637,
+      "project": "simbody",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.0041
+      },
+      "diagnostics": [],
+      "duration_seconds": 7.083597,
+      "project": "stdexec",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.0467
+      },
+      "diagnostics": [],
+      "duration_seconds": 7.298968,
+      "project": "symengine",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.0013
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.384518,
+      "project": "tinyspline",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.0677
+      },
+      "diagnostics": [],
+      "duration_seconds": 4.747192,
+      "project": "unicorn",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.0053
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.584766,
+      "project": "yaml-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 3.9229
+      },
+      "diagnostics": [],
+      "duration_seconds": 207.982527,
+      "project": "z3",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-tagged-union-member-count": 0.0083
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.393196,
+      "project": "zstd",
+      "status": "COMPLETED"
+    }
+  ],
+  "runner_arch": "ARM64",
+  "started_at": "2026-12-27T07:01:08+00:00",
+  "status": "COMPLETED",
+  "toolchain": null
+}
