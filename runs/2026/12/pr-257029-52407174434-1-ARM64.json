@@ -1,0 +1,907 @@
+{
+  "artifact_url": "https://github.com/clang-tidy-infra/CTIT/actions/runs/52407174434/artifacts/18100745828",
+  "baseline": {
+    "llvm_revision": "70c42bc221deafaf01328bbe58ffa07dd0186dc8",
+    "project_runs": [
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 10.91618,
+        "project": "abseil-cpp",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 20.405869,
+        "project": "assimp",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 0.771575,
+        "project": "box2d",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 16.531914,
+        "project": "capnproto",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 4.763546,
+        "project": "catch2",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 13.776578,
+        "project": "cppcheck",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 2.481435,
+        "project": "curl",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 5.936521,
+        "project": "cxxopts",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 33.574404,
+        "project": "doxygen",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 49.290853,
+        "project": "duckdb",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 26.178117,
+        "project": "flatbuffers",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 9.719464,
+        "project": "fmt",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 13.702874,
+        "project": "harfbuzz",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 0.291584,
+        "project": "hidapi",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 1.545084,
+        "project": "libgit2",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 4.619863,
+        "project": "libobjc2",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 0.497934,
+        "project": "libsoundio",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 0.754337,
+        "project": "libuv",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 4.55712,
+        "project": "libzmq",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 349.609325,
+        "project": "llvm-project",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 9.140582,
+        "project": "oatpp",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 2.236475,
+        "project": "open62541",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 44.103149,
+        "project": "poco",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 15.187241,
+        "project": "re2",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 41.521464,
+        "project": "simbody",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 6.351718,
+        "project": "stdexec",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 7.688335,
+        "project": "symengine",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 2.267635,
+        "project": "tinyspline",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 3.959233,
+        "project": "unicorn",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 2.487625,
+        "project": "yaml-cpp",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 202.683895,
+        "project": "z3",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": null,
+        "diagnostics": [],
+        "duration_seconds": 2.116066,
+        "project": "zstd",
+        "status": "COMPLETED"
+      }
+    ]
+  },
+  "check_config": {},
+  "check_name": "clang-diagnostic-unused-but-set-private-field",
+  "duration_seconds": 3158.541526,
+  "finished_at": "2026-12-29T00:13:01.541526Z",
+  "github_run_attempt": 1,
+  "github_run_id": 52407174434,
+  "llvm_revision": "70c42bc221deafaf01328bbe58ffa07dd0186dc8+patch:e4ddc03310f479cef71e315ee3e2f90f1de7a0417049a6a71620eb322792155f",
+  "pr_number": 257029,
+  "project_runs": [
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 10.913049,
+      "project": "abseil-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [
+        {
+          "column": 14,
+          "file": "code/AssetLib/IQM/IQMImporter.h",
+          "line": 73,
+          "message": "private field 'mScene' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 7,
+          "file": "code/PostProcessing/PretransformVertices.h",
+          "line": 162,
+          "message": "private field 'mConfigPointCloud' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 10,
+          "file": "code/AssetLib/AC/ACLoader.h",
+          "line": 250,
+          "message": "private field 'configSplitBFCull' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 14,
+          "file": "code/PostProcessing/RemoveVCProcess.h",
+          "line": 113,
+          "message": "private field 'mScene' set but not used",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 19.304184,
+      "project": "assimp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [
+        {
+          "column": 9,
+          "file": "src/../include/box2d/b2_dynamic_tree.h",
+          "line": 160,
+          "message": "private field 'm_path' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 8,
+          "file": "src/../include/box2d/b2_dynamic_tree.h",
+          "line": 162,
+          "message": "private field 'm_insertionCount' set but not used",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 0.615608,
+      "project": "box2d",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 18.131034,
+      "project": "capnproto",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [
+        {
+          "column": 14,
+          "file": "src/catch2/../catch2/internal/catch_fatal_condition_handler.hpp",
+          "line": 26,
+          "message": "private field 'm_started' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 16,
+          "file": "src/catch2/../catch2/catch_message.hpp",
+          "line": 78,
+          "message": "private field 'm_captured' set but not used",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 5.224118,
+      "project": "catch2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 13.095469,
+      "project": "cppcheck",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 2.442595,
+      "project": "curl",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 4.727579,
+      "project": "cxxopts",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [
+        {
+          "column": 17,
+          "file": "src/docbookgen.h",
+          "line": 92,
+          "message": "private field 'm_lineNumber' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 17,
+          "file": "src/docbookgen.h",
+          "line": 95,
+          "message": "private field 'm_insideSpecialHL' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 10,
+          "file": "src/formula.h",
+          "line": 53,
+          "message": "private field 'm_cachedDark' set but not used",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 27.079145,
+      "project": "doxygen",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [
+        {
+          "column": 8,
+          "file": "src/include/duckdb/storage/buffer/buffer_list.hpp",
+          "line": 53,
+          "message": "private field 'count' set but not used",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 45.946831,
+      "project": "duckdb",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [
+        {
+          "column": 16,
+          "file": "include/flatbuffers/idl.h",
+          "line": 962,
+          "message": "private field 'has_been_checked_' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 7,
+          "file": "src/idl_gen_swift.cpp",
+          "line": 152,
+          "message": "private field 'namespace_depth' set but not used",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 30.700887,
+      "project": "flatbuffers",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 10.076994,
+      "project": "fmt",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 13.909103,
+      "project": "harfbuzz",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 0.284755,
+      "project": "hidapi",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 1.51232,
+      "project": "libgit2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 4.355821,
+      "project": "libobjc2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 0.627803,
+      "project": "libsoundio",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 0.896102,
+      "project": "libuv",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 4.716427,
+      "project": "libzmq",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [
+        {
+          "column": 8,
+          "file": "clang/lib/Basic/Targets/Mips.h",
+          "line": 38,
+          "message": "private field 'UseIndirectJumpHazard' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 15,
+          "file": "clang/lib/Frontend/ASTConsumers.cpp",
+          "line": 208,
+          "message": "private field 'Context' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 22,
+          "file": "clang/include/clang/Frontend/LogDiagnosticPrinter.h",
+          "line": 53,
+          "message": "private field 'LangOpts' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 27,
+          "file": "clang/lib/Sema/SemaCodeComplete.cpp",
+          "line": 211,
+          "message": "private field 'ObjCImplementation' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 12,
+          "file": "clang/lib/Basic/Targets/ARM.h",
+          "line": 83,
+          "message": "private field 'Crypto' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 15,
+          "file": "clang/lib/StaticAnalyzer/Checkers/MmapWriteExecChecker.cpp",
+          "line": 37,
+          "message": "private field 'ProtRead' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 33,
+          "file": "clang/lib/StaticAnalyzer/Checkers/ObjCSuperDeallocChecker.cpp",
+          "line": 30,
+          "message": "private field 'IINSObject' set but not used",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 359.787569,
+      "project": "llvm-project",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 8.514746,
+      "project": "oatpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 2.490187,
+      "project": "open62541",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [
+        {
+          "column": 17,
+          "file": "Net/include/Poco/Net/HTTPReactorServerSession.h",
+          "line": 55,
+          "message": "private field '_pend' set but not used",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 45.361743,
+      "project": "poco",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 14.610693,
+      "project": "re2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [
+        {
+          "column": 45,
+          "file": "SimTKmath/Geometry/src/ContactGeometryImpl.h",
+          "line": 464,
+          "message": "private field 'ownerp' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 9,
+          "file": "Simbody/./include/simbody/internal/ContactSurface.h",
+          "line": 305,
+          "message": "private field 'm_restitution' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 10,
+          "file": "Simbody/src/SimbodyMatterSubsystemRep.h",
+          "line": 113,
+          "message": "private field 'topologyRealized' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 10,
+          "file": "SimTKmath/Integrators/src/CPodesIntegratorRep.h",
+          "line": 76,
+          "message": "private field 'previousStartTime' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 10,
+          "file": "SimTKmath/Integrators/src/AbstractIntegratorRep.h",
+          "line": 163,
+          "message": "private field 'initialized' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 19,
+          "file": "Simbody/tests/adhoc/TimsBoxPGS.cpp",
+          "line": 2191,
+          "message": "private field 'm_b' set but not used",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 42.395432,
+      "project": "simbody",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 7.432392,
+      "project": "stdexec",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 7.429041,
+      "project": "symengine",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 2.323196,
+      "project": "tinyspline",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 4.75055,
+      "project": "unicorn",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 2.810323,
+      "project": "yaml-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [
+        {
+          "column": 29,
+          "file": "src/sat/sat_model_converter.h",
+          "line": 50,
+          "message": "private field 'm_counter' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 28,
+          "file": "src/muz/rel/dl_bound_relation.cpp",
+          "line": 235,
+          "message": "private field 'm_interval' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 14,
+          "file": "src/muz/rel/dl_sparse_table.cpp",
+          "line": 1123,
+          "message": "private field 'm_joining_neg_non_functional' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 12,
+          "file": "src/sat/tactic/sat2goal.h",
+          "line": 39,
+          "message": "private field 'm_imp' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 39,
+          "file": "src/ast/simplifiers/euf_completion.h",
+          "line": 128,
+          "message": "private field 'm_ff' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 14,
+          "file": "src/muz/spacer/spacer_proof_utils.cpp",
+          "line": 88,
+          "message": "private field 'm_is_strict' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 44,
+          "file": "src/ackermannization/lackr_model_constructor.h",
+          "line": 52,
+          "message": "private field 'm_state' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 26,
+          "file": "src/muz/transforms/dl_mk_array_eq_rewrite.h",
+          "line": 32,
+          "message": "private field 'm_src_set' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 26,
+          "file": "src/muz/transforms/dl_mk_array_eq_rewrite.h",
+          "line": 33,
+          "message": "private field 'm_dst' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 26,
+          "file": "src/muz/transforms/dl_mk_array_eq_rewrite.h",
+          "line": 35,
+          "message": "private field 'm_cnt' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 28,
+          "file": "src/muz/base/dl_rule_transformer.h",
+          "line": 76,
+          "message": "private field 'm_transformer' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 19,
+          "file": "src/tactic/core/nnf_tactic.cpp",
+          "line": 25,
+          "message": "private field 'm_nnf' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 18,
+          "file": "src/math/lp/int_gcd_test.h",
+          "line": 49,
+          "message": "private field 'm_delay' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 12,
+          "file": "src/muz/spacer/spacer_ind_lemma_generalizer.cpp",
+          "line": 45,
+          "message": "private field 'm_lemma' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 36,
+          "file": "src/muz/base/rule_properties.h",
+          "line": 51,
+          "message": "private field 'm_collected' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 22,
+          "file": "src/ast/ast_smt_pp.cpp",
+          "line": 190,
+          "message": "private field 'm_fpa_fid' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 22,
+          "file": "src/smt/smt_parallel.h",
+          "line": 413,
+          "message": "private field 'm_shared_units_prefix' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 22,
+          "file": "src/smt/smt_parallel.h",
+          "line": 414,
+          "message": "private field 'm_num_initial_atoms' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 22,
+          "file": "src/opt/maxcore.cpp",
+          "line": 132,
+          "message": "private field 'm_maximize_assignment' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 22,
+          "file": "src/opt/maxcore.cpp",
+          "line": 133,
+          "message": "private field 'm_max_correction_set_size' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 22,
+          "file": "src/opt/maxcore.cpp",
+          "line": 134,
+          "message": "private field 'm_wmax' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 22,
+          "file": "src/opt/maxcore.cpp",
+          "line": 136,
+          "message": "private field 'm_pivot_on_cs' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 22,
+          "file": "src/opt/maxcore.cpp",
+          "line": 141,
+          "message": "private field 'm_dump_benchmarks' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 22,
+          "file": "src/opt/maxcore.cpp",
+          "line": 143,
+          "message": "private field 'm_lns_conflicts' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 37,
+          "file": "src/tactic/arith/nla2bv_tactic.cpp",
+          "line": 62,
+          "message": "private field 'm_default_bv_size' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 21,
+          "file": "src/tactic/arith/nla2bv_tactic.cpp",
+          "line": 412,
+          "message": "private field 'm_imp' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 12,
+          "file": "src/nlsat/tactic/goal2nlsat.h",
+          "line": 34,
+          "message": "private field 'm_imp' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 14,
+          "file": "src/muz/base/dl_costs.h",
+          "line": 94,
+          "message": "private field 'm_running' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 22,
+          "file": "src/ast/simplifiers/bound_propagator.h",
+          "line": 63,
+          "message": "private field 'm_act' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 22,
+          "file": "src/ast/simplifiers/bound_propagator.h",
+          "line": 64,
+          "message": "private field 'm_counter' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 34,
+          "file": "src/solver/parallel_tactical.cpp",
+          "line": 181,
+          "message": "private field 'm_num_bb_threads' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 26,
+          "file": "src/solver/parallel_tactical.cpp",
+          "line": 1355,
+          "message": "private field 'm_shared_units_prefix' set but not used",
+          "verdict": "TP"
+        },
+        {
+          "column": 26,
+          "file": "src/solver/parallel_tactical.cpp",
+          "line": 1356,
+          "message": "private field 'm_num_initial_atoms' set but not used",
+          "verdict": "TP"
+        }
+      ],
+      "duration_seconds": 206.994383,
+      "project": "z3",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": null,
+      "diagnostics": [],
+      "duration_seconds": 2.424201,
+      "project": "zstd",
+      "status": "COMPLETED"
+    }
+  ],
+  "runner_arch": "ARM64",
+  "started_at": "2026-12-28T23:20:23+00:00",
+  "status": "COMPLETED",
+  "toolchain": null
+}
