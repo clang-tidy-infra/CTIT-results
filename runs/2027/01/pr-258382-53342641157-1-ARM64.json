@@ -1,0 +1,912 @@
+{
+  "artifact_url": "https://github.com/clang-tidy-infra/CTIT/actions/runs/53342641157/artifacts/18490845845",
+  "baseline": {
+    "llvm_revision": "4a17cf45c935d76d5fbfdd94643bac416e655f16",
+    "project_runs": [
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 0.6614
+        },
+        "diagnostics": [
+          {
+            "column": 32,
+            "file": "absl/strings/internal/str_format/float_conversion.cc",
+            "line": 201,
+            "message": "either cast from 'int' to 'size_t' (aka 'unsigned long') is ineffective, or there is loss of precision before the conversion",
+            "verdict": null
+          }
+        ],
+        "duration_seconds": 11.461975,
+        "project": "abseil-cpp",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 0.4986
+        },
+        "diagnostics": [
+          {
+            "column": 13,
+            "file": "code/AssetLib/X3D/X3DImporter_Geometry3D.cpp",
+            "line": 293,
+            "message": "either cast from 'int32_t' (aka 'int') to 'size_t' (aka 'unsigned long') is ineffective, or there is loss of precision before the conversion",
+            "verdict": null
+          }
+        ],
+        "duration_seconds": 30.016921,
+        "project": "assimp",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 0.0533
+        },
+        "diagnostics": [],
+        "duration_seconds": 0.726651,
+        "project": "box2d",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 1.0224
+        },
+        "diagnostics": [],
+        "duration_seconds": 20.004704,
+        "project": "capnproto",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 0.0554
+        },
+        "diagnostics": [
+          {
+            "column": 39,
+            "file": "src/catch2/../catch2/benchmark/detail/catch_estimate_clock.hpp",
+            "line": 29,
+            "message": "either cast from 'int' to 'size_t' (aka 'unsigned long') is ineffective, or there is loss of precision before the conversion",
+            "verdict": null
+          }
+        ],
+        "duration_seconds": 5.30916,
+        "project": "catch2",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 0.9749
+        },
+        "diagnostics": [],
+        "duration_seconds": 12.988983,
+        "project": "cppcheck",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 1.3458
+        },
+        "diagnostics": [],
+        "duration_seconds": 2.662496,
+        "project": "curl",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 0.0132
+        },
+        "diagnostics": [
+          {
+            "column": 19,
+            "file": "include/cxxopts.hpp",
+            "line": 603,
+            "message": "either cast from 'int' to 'US' (aka 'unsigned long') is ineffective, or there is loss of precision before the conversion",
+            "verdict": null
+          },
+          {
+            "column": 19,
+            "file": "include/cxxopts.hpp",
+            "line": 607,
+            "message": "either cast from 'int' to 'US' (aka 'unsigned long') is ineffective, or there is loss of precision before the conversion",
+            "verdict": null
+          }
+        ],
+        "duration_seconds": 4.821304,
+        "project": "cxxopts",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 2.3131
+        },
+        "diagnostics": [
+          {
+            "column": 42,
+            "file": "src/cite.cpp",
+            "line": 222,
+            "message": "either cast from 'int' to 'size_t' (aka 'unsigned long') is ineffective, or there is loss of precision before the conversion",
+            "verdict": null
+          },
+          {
+            "column": 23,
+            "file": "src/definition.cpp",
+            "line": 895,
+            "message": "either cast from 'int' to 'size_t' (aka 'unsigned long') is ineffective, or there is loss of precision before the conversion",
+            "verdict": null
+          }
+        ],
+        "duration_seconds": 36.895625,
+        "project": "doxygen",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 1.6383
+        },
+        "diagnostics": [
+          {
+            "column": 25,
+            "file": "benchmark/benchmark_runner.cpp",
+            "line": 111,
+            "message": "either cast from 'int' to 'size_t' (aka 'unsigned long') is ineffective, or there is loss of precision before the conversion",
+            "verdict": null
+          },
+          {
+            "column": 25,
+            "file": "tools/rest/server.cpp",
+            "line": 194,
+            "message": "either cast from 'int' to 'size_t' (aka 'unsigned long') is ineffective, or there is loss of precision before the conversion",
+            "verdict": null
+          }
+        ],
+        "duration_seconds": 52.975535,
+        "project": "duckdb",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 1.0616
+        },
+        "diagnostics": [],
+        "duration_seconds": 33.779116,
+        "project": "flatbuffers",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 0.4341
+        },
+        "diagnostics": [],
+        "duration_seconds": 12.134939,
+        "project": "fmt",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 0.9883
+        },
+        "diagnostics": [],
+        "duration_seconds": 16.241765,
+        "project": "harfbuzz",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 0.0015
+        },
+        "diagnostics": [],
+        "duration_seconds": 0.306596,
+        "project": "hidapi",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 0.6205
+        },
+        "diagnostics": [
+          {
+            "column": 12,
+            "file": "src/libgit2/repository.c",
+            "line": 508,
+            "message": "either cast from 'int' to 'size_t' (aka 'unsigned long') is ineffective, or there is loss of precision before the conversion",
+            "verdict": null
+          },
+          {
+            "column": 37,
+            "file": "src/libgit2/pack.c",
+            "line": 221,
+            "message": "either cast from 'int' to 'size_t' (aka 'unsigned long') is ineffective, or there is loss of precision before the conversion",
+            "verdict": null
+          },
+          {
+            "column": 13,
+            "file": "src/libgit2/odb.c",
+            "line": 104,
+            "message": "either cast from 'int' to 'size_t' (aka 'unsigned long') is ineffective, or there is loss of precision before the conversion",
+            "verdict": null
+          }
+        ],
+        "duration_seconds": 1.576507,
+        "project": "libgit2",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 0.0629
+        },
+        "diagnostics": [],
+        "duration_seconds": 5.768034,
+        "project": "libobjc2",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 0.0166
+        },
+        "diagnostics": [],
+        "duration_seconds": 0.649569,
+        "project": "libsoundio",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 0.1114
+        },
+        "diagnostics": [],
+        "duration_seconds": 0.853851,
+        "project": "libuv",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 0.2273
+        },
+        "diagnostics": [],
+        "duration_seconds": 5.064442,
+        "project": "libzmq",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 135.7136
+        },
+        "diagnostics": [
+          {
+            "column": 30,
+            "file": "clang/lib/Lex/Lexer.cpp",
+            "line": 3522,
+            "message": "either cast from 'unsigned int' to 'ptrdiff_t' (aka 'long') is ineffective, or there is loss of precision before the conversion",
+            "verdict": null
+          }
+        ],
+        "duration_seconds": 407.393224,
+        "project": "llvm-project",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 0.4065
+        },
+        "diagnostics": [],
+        "duration_seconds": 10.611807,
+        "project": "oatpp",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 1.4044
+        },
+        "diagnostics": [],
+        "duration_seconds": 3.065268,
+        "project": "open62541",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 2.6302
+        },
+        "diagnostics": [
+          {
+            "column": 55,
+            "file": "dependencies/png/src/pngwutil.c",
+            "line": 1219,
+            "message": "either cast from 'png_uint_32' (aka 'unsigned int') to 'size_t' (aka 'unsigned long') is ineffective, or there is loss of precision before the conversion",
+            "verdict": null
+          },
+          {
+            "column": 22,
+            "file": "dependencies/v8_double_conversion/src/ieee.h",
+            "line": 277,
+            "message": "either cast from 'int' to 'uint64_t' (aka 'unsigned long') is ineffective, or there is loss of precision before the conversion",
+            "verdict": null
+          },
+          {
+            "column": 35,
+            "file": "dependencies/sqlite3/src/sqlite3.c",
+            "line": 85086,
+            "message": "either cast from 'int' to 'u64' (aka 'unsigned long long') is ineffective, or there is loss of precision before the conversion",
+            "verdict": null
+          },
+          {
+            "column": 20,
+            "file": "Net/src/SocketProactor.cpp",
+            "line": 62,
+            "message": "either cast from 'int' to 'std::size_t' (aka 'unsigned long') is ineffective, or there is loss of precision before the conversion",
+            "verdict": null
+          },
+          {
+            "column": 9,
+            "file": "Data/SQLParser/src/parser/flex_lexer.cpp",
+            "line": 4608,
+            "message": "either cast from 'int' to 'yy_size_t' (aka 'unsigned long') is ineffective, or there is loss of precision before the conversion",
+            "verdict": null
+          },
+          {
+            "column": 35,
+            "file": "Data/SQLParser/src/parser/flex_lexer.cpp",
+            "line": 4896,
+            "message": "either cast from 'int' to 'yy_size_t' (aka 'unsigned long') is ineffective, or there is loss of precision before the conversion",
+            "verdict": null
+          },
+          {
+            "column": 6,
+            "file": "Data/SQLParser/src/parser/flex_lexer.cpp",
+            "line": 5149,
+            "message": "either cast from 'int' to 'yy_size_t' (aka 'unsigned long') is ineffective, or there is loss of precision before the conversion",
+            "verdict": null
+          }
+        ],
+        "duration_seconds": 50.806204,
+        "project": "poco",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 0.0886
+        },
+        "diagnostics": [],
+        "duration_seconds": 16.017513,
+        "project": "re2",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 24.3925
+        },
+        "diagnostics": [],
+        "duration_seconds": 48.956985,
+        "project": "simbody",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 0.0211
+        },
+        "diagnostics": [],
+        "duration_seconds": 8.190058,
+        "project": "stdexec",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 0.4572
+        },
+        "diagnostics": [],
+        "duration_seconds": 7.871422,
+        "project": "symengine",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 0.0217
+        },
+        "diagnostics": [],
+        "duration_seconds": 2.663114,
+        "project": "tinyspline",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 2.1853
+        },
+        "diagnostics": [],
+        "duration_seconds": 5.209647,
+        "project": "unicorn",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 0.0662
+        },
+        "diagnostics": [],
+        "duration_seconds": 2.328618,
+        "project": "yaml-cpp",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 45.5328
+        },
+        "diagnostics": [],
+        "duration_seconds": 239.617481,
+        "project": "z3",
+        "status": "COMPLETED"
+      },
+      {
+        "check_profile": {
+          "bugprone-misplaced-widening-cast": 0.3178
+        },
+        "diagnostics": [
+          {
+            "column": 22,
+            "file": "lib/compress/zstd_compress_superblock.c",
+            "line": 93,
+            "message": "either cast from 'int' to 'size_t' (aka 'unsigned long') is ineffective, or there is loss of precision before the conversion",
+            "verdict": null
+          }
+        ],
+        "duration_seconds": 2.486522,
+        "project": "zstd",
+        "status": "COMPLETED"
+      }
+    ]
+  },
+  "check_config": {},
+  "check_name": "bugprone-misplaced-widening-cast",
+  "duration_seconds": 2711.958815,
+  "finished_at": "2027-01-02T21:17:03.958815Z",
+  "github_run_attempt": 1,
+  "github_run_id": 53342641157,
+  "llvm_revision": "4a17cf45c935d76d5fbfdd94643bac416e655f16+patch:3e19c59a857f2f876c8fdda9ca49fc2aa18da24576184399149a3e140a16c711",
+  "pr_number": 258382,
+  "project_runs": [
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 0.6115
+      },
+      "diagnostics": [
+        {
+          "column": 32,
+          "file": "absl/strings/internal/str_format/float_conversion.cc",
+          "line": 201,
+          "message": "result of operator '+' is computed in type 'int' and may be truncated before conversion to 'size_t' (aka 'unsigned long'); cast an operand to 'size_t' first",
+          "verdict": null
+        }
+      ],
+      "duration_seconds": 11.585884,
+      "project": "abseil-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 0.4552
+      },
+      "diagnostics": [
+        {
+          "column": 13,
+          "file": "code/AssetLib/X3D/X3DImporter_Geometry3D.cpp",
+          "line": 293,
+          "message": "result of operator '*' is computed in type 'int32_t' (aka 'int') and may be truncated before conversion to 'size_t' (aka 'unsigned long'); cast an operand to 'size_t' first",
+          "verdict": null
+        }
+      ],
+      "duration_seconds": 31.433146,
+      "project": "assimp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 0.0533
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.671127,
+      "project": "box2d",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 0.9524
+      },
+      "diagnostics": [],
+      "duration_seconds": 19.152912,
+      "project": "capnproto",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 0.0564
+      },
+      "diagnostics": [
+        {
+          "column": 39,
+          "file": "src/catch2/../catch2/benchmark/detail/catch_estimate_clock.hpp",
+          "line": 29,
+          "message": "result of operator '+' is computed in type 'int' and may be truncated before conversion to 'size_t' (aka 'unsigned long'); cast an operand to 'size_t' first",
+          "verdict": null
+        }
+      ],
+      "duration_seconds": 5.51725,
+      "project": "catch2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 0.9701
+      },
+      "diagnostics": [],
+      "duration_seconds": 14.238795,
+      "project": "cppcheck",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 1.3196
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.62258,
+      "project": "curl",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 0.013
+      },
+      "diagnostics": [
+        {
+          "column": 19,
+          "file": "include/cxxopts.hpp",
+          "line": 603,
+          "message": "result of operator '+' is computed in type 'int' and may be truncated before conversion to 'US' (aka 'unsigned long'); cast an operand to 'US' first",
+          "verdict": null
+        },
+        {
+          "column": 19,
+          "file": "include/cxxopts.hpp",
+          "line": 607,
+          "message": "result of operator '+' is computed in type 'int' and may be truncated before conversion to 'US' (aka 'unsigned long'); cast an operand to 'US' first",
+          "verdict": null
+        }
+      ],
+      "duration_seconds": 4.653246,
+      "project": "cxxopts",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 2.3721
+      },
+      "diagnostics": [
+        {
+          "column": 42,
+          "file": "src/cite.cpp",
+          "line": 222,
+          "message": "result of operator '+' is computed in type 'int' and may be truncated before conversion to 'size_t' (aka 'unsigned long'); cast an operand to 'size_t' first",
+          "verdict": null
+        },
+        {
+          "column": 23,
+          "file": "src/definition.cpp",
+          "line": 895,
+          "message": "result of operator '+' is computed in type 'int' and may be truncated before conversion to 'size_t' (aka 'unsigned long'); cast an operand to 'size_t' first",
+          "verdict": null
+        }
+      ],
+      "duration_seconds": 31.554179,
+      "project": "doxygen",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 1.5782
+      },
+      "diagnostics": [
+        {
+          "column": 25,
+          "file": "benchmark/benchmark_runner.cpp",
+          "line": 111,
+          "message": "result of operator '*' is computed in type 'int' and may be truncated before conversion to 'size_t' (aka 'unsigned long'); cast an operand to 'size_t' first",
+          "verdict": null
+        },
+        {
+          "column": 25,
+          "file": "tools/rest/server.cpp",
+          "line": 194,
+          "message": "result of operator '*' is computed in type 'int' and may be truncated before conversion to 'size_t' (aka 'unsigned long'); cast an operand to 'size_t' first",
+          "verdict": null
+        }
+      ],
+      "duration_seconds": 54.07132,
+      "project": "duckdb",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 0.8399
+      },
+      "diagnostics": [],
+      "duration_seconds": 30.764046,
+      "project": "flatbuffers",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 0.4376
+      },
+      "diagnostics": [],
+      "duration_seconds": 10.128541,
+      "project": "fmt",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 1.0138
+      },
+      "diagnostics": [],
+      "duration_seconds": 16.700581,
+      "project": "harfbuzz",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 0.0016
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.29994,
+      "project": "hidapi",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 0.6391
+      },
+      "diagnostics": [
+        {
+          "column": 13,
+          "file": "src/libgit2/odb.c",
+          "line": 104,
+          "message": "result of operator '+' is computed in type 'int' and may be truncated before conversion to 'size_t' (aka 'unsigned long'); cast an operand to 'size_t' first",
+          "verdict": null
+        },
+        {
+          "column": 12,
+          "file": "src/libgit2/repository.c",
+          "line": 508,
+          "message": "result of operator '+' is computed in type 'int' and may be truncated before conversion to 'size_t' (aka 'unsigned long'); cast an operand to 'size_t' first",
+          "verdict": null
+        },
+        {
+          "column": 37,
+          "file": "src/libgit2/pack.c",
+          "line": 221,
+          "message": "result of operator '+' is computed in type 'int' and may be truncated before conversion to 'size_t' (aka 'unsigned long'); cast an operand to 'size_t' first",
+          "verdict": null
+        }
+      ],
+      "duration_seconds": 1.536849,
+      "project": "libgit2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 0.0629
+      },
+      "diagnostics": [],
+      "duration_seconds": 5.564416,
+      "project": "libobjc2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 0.0165
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.665832,
+      "project": "libsoundio",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 0.087
+      },
+      "diagnostics": [],
+      "duration_seconds": 0.834578,
+      "project": "libuv",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 0.2352
+      },
+      "diagnostics": [],
+      "duration_seconds": 5.039088,
+      "project": "libzmq",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 136.8336
+      },
+      "diagnostics": [
+        {
+          "column": 30,
+          "file": "clang/lib/Lex/Lexer.cpp",
+          "line": 3522,
+          "message": "result of operator '+' is computed in type 'unsigned int' and may be truncated before conversion to 'ptrdiff_t' (aka 'long'); cast an operand to 'ptrdiff_t' first",
+          "verdict": null
+        }
+      ],
+      "duration_seconds": 418.648231,
+      "project": "llvm-project",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 0.4037
+      },
+      "diagnostics": [],
+      "duration_seconds": 9.761977,
+      "project": "oatpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 1.3431
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.811968,
+      "project": "open62541",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 2.5245
+      },
+      "diagnostics": [
+        {
+          "column": 22,
+          "file": "dependencies/v8_double_conversion/src/ieee.h",
+          "line": 277,
+          "message": "result of operator '+' is computed in type 'int' and may be truncated before conversion to 'uint64_t' (aka 'unsigned long'); cast an operand to 'uint64_t' first",
+          "verdict": null
+        },
+        {
+          "column": 20,
+          "file": "Net/src/SocketProactor.cpp",
+          "line": 62,
+          "message": "result of operator '+' is computed in type 'int' and may be truncated before conversion to 'std::size_t' (aka 'unsigned long'); cast an operand to 'std::size_t' first",
+          "verdict": null
+        },
+        {
+          "column": 35,
+          "file": "dependencies/sqlite3/src/sqlite3.c",
+          "line": 85086,
+          "message": "result of operator '+' is computed in type 'int' and may be truncated before conversion to 'u64' (aka 'unsigned long long'); cast an operand to 'u64' first",
+          "verdict": null
+        },
+        {
+          "column": 9,
+          "file": "Data/SQLParser/src/parser/flex_lexer.cpp",
+          "line": 4608,
+          "message": "result of operator '+' is computed in type 'int' and may be truncated before conversion to 'yy_size_t' (aka 'unsigned long'); cast an operand to 'yy_size_t' first",
+          "verdict": null
+        },
+        {
+          "column": 35,
+          "file": "Data/SQLParser/src/parser/flex_lexer.cpp",
+          "line": 4896,
+          "message": "result of operator '+' is computed in type 'int' and may be truncated before conversion to 'yy_size_t' (aka 'unsigned long'); cast an operand to 'yy_size_t' first",
+          "verdict": null
+        },
+        {
+          "column": 6,
+          "file": "Data/SQLParser/src/parser/flex_lexer.cpp",
+          "line": 5149,
+          "message": "result of operator '+' is computed in type 'int' and may be truncated before conversion to 'yy_size_t' (aka 'unsigned long'); cast an operand to 'yy_size_t' first",
+          "verdict": null
+        },
+        {
+          "column": 55,
+          "file": "dependencies/png/src/pngwutil.c",
+          "line": 1219,
+          "message": "result of operator '+' is computed in type 'png_uint_32' (aka 'unsigned int') and may be truncated before conversion to 'size_t' (aka 'unsigned long'); cast an operand to 'size_t' first",
+          "verdict": null
+        }
+      ],
+      "duration_seconds": 50.828671,
+      "project": "poco",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 0.074
+      },
+      "diagnostics": [],
+      "duration_seconds": 13.12987,
+      "project": "re2",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 24.3531
+      },
+      "diagnostics": [],
+      "duration_seconds": 50.361436,
+      "project": "simbody",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 0.0188
+      },
+      "diagnostics": [],
+      "duration_seconds": 8.37221,
+      "project": "stdexec",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 0.5071
+      },
+      "diagnostics": [],
+      "duration_seconds": 8.86291,
+      "project": "symengine",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 0.0218
+      },
+      "diagnostics": [],
+      "duration_seconds": 2.200879,
+      "project": "tinyspline",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 2.0915
+      },
+      "diagnostics": [],
+      "duration_seconds": 5.415686,
+      "project": "unicorn",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 0.0278
+      },
+      "diagnostics": [],
+      "duration_seconds": 3.097253,
+      "project": "yaml-cpp",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 44.721
+      },
+      "diagnostics": [],
+      "duration_seconds": 242.383665,
+      "project": "z3",
+      "status": "COMPLETED"
+    },
+    {
+      "check_profile": {
+        "bugprone-misplaced-widening-cast": 0.2961
+      },
+      "diagnostics": [
+        {
+          "column": 22,
+          "file": "lib/compress/zstd_compress_superblock.c",
+          "line": 93,
+          "message": "result of operator '+' is computed in type 'int' and may be truncated before conversion to 'size_t' (aka 'unsigned long'); cast an operand to 'size_t' first",
+          "verdict": null
+        }
+      ],
+      "duration_seconds": 2.75592,
+      "project": "zstd",
+      "status": "COMPLETED"
+    }
+  ],
+  "runner_arch": "ARM64",
+  "started_at": "2027-01-02T20:31:52+00:00",
+  "status": "COMPLETED",
+  "toolchain": null
+}
